@@ -1,0 +1,623 @@
+[00:00:13]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-11-19)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 5
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 4 Wins
+🔴 Losing Trades: 1 Losses
+📊 Win Rate: 80.0%
+🏆 Top Winning Pair (MVP): CRASH900 [2W / 0L (+$664.53)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $16713.23 USD
+💰 New Account Balance: $17771.66 USD
+📈 Net Realized PnL: +$1058.43 USD (+4.2R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🚀 Strategy 5B Pro [LIVE]:
+  • 3 Trades (3W / 0L • 100.0% WR)
+  • Realized PnL: +$990.44 USD (+3.9R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 7 Trades (2W / 5L • 28.6% WR)
+  • Theoretical PnL: -$642.82 USD (-2.4R)
+🔬 Strategy SMC [LIVE]:
+  • 2 Trades (1W / 1L • 50.0% WR)
+  • Realized PnL: +$67.99 USD (+0.3R)
+🔬 Strategy SMC [PAPER SANDBOX]:
+  • 1 Trades (1W / 0L • 100.0% WR)
+  • Theoretical PnL: +$338.62 USD (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 CRASH900: 2 Trades (2W / 0L) • 100% WR • +$664.53 (+2.6R)
+🟢 BOOM600: 2 Trades (1W / 1L) • 50% WR • +$55.28 (+0.3R)
+🟢 BOOM1000: 1 Trades (1W / 0L) • 100% WR • +$338.62 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — DAILY SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 8 Trades (3W / 5L • 37.5% WR)
+📈 Theoretical Net PnL: $-304.20 USD (-1.1R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🟢 BOOM1000: 4 Trades (3W / 1L) • +$765.13 (+2.9R)
+🔴 CRASH900: 2 Trades (0W / 2L) • -$532.13 (-2.0R)
+🔴 BOOM600: 2 Trades (0W / 2L) • -$537.20 (-2.0R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[00:00:26]
+🌅 [NEW TRADING DAY ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Starting Balance: $17771.66 USD
+🏦 Week Anchor Balance: $7764.23 USD
+🛡️ Trade Risk Model: 3.0% ($266.57 USD / trade anchored to week start)
+🎯 Daily Profit Target: +$1039.62 USD (Auto: 3 Wins • +3.9R Target)
+🛡️ Daily Max Loss Floor: -$799.71 USD (Auto: 3 Losses • -3.0R Floor)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 Market Structure Watchlist (0/12 Aligned):
+  • No pairs fully 1D+4H+1H aligned at rollover — hunting structure shifts.
+⏸️ Standby (12): BOOM500 (1D bullish/1H bullish), BOOM300N (1D bullish/4H bullish/1H bullish), BOOM900 (1D bullish), BOOM600 (1D bullish/4H bullish/1H bullish), BOOM1000 (4H bullish/1H chop 0.02% (min 0.08%)), BOOM150N (1D bullish/4H bullish/1H bullish), CRASH300N (1D bearish), CRASH500 (1D bearish/4H bearish/1H bearish), CRASH600 (1D bearish/4H bearish/1H bearish), CRASH900 (4H bearish/1H bearish), CRASH1000 (1D bearish/4H bearish/1H bearish), CRASH150N (1D bearish)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Target & Max Loss auto-calculated from weekly start balance. Send /target or /maxloss to override anytime.
+
+[01:54:48]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 🔬 INCUBATOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (0.27% clr ≥ 0.08%)
+• 48H Dealing Range: 33.5% (Inside [20%-80%] Zone)
+• Shift Trigger: 4H 50 EMA flipped BEARISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[01:55:18]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY 5B PRO (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 14879.74
+🛡️ Stop Loss: 14907.17
+🏆 Take Profit: 14844.07 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $17771.66 USD
+🏛️ Dealing Range: Macro Range: 32.3% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (3.2x ATR)
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 3.2x ATR • Decelerated • Ignition Break)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[03:18:38]
+🔬 🟢 [MYTRADA INCUBATION OUTCOME — TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Strategy: Strategy 5B Pro (Paper)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Outcome: +1.3R (+$346.54 USD Paper Return)
+🎯 Entry: 14879.74 ➔ 🏆 TP: 14844.07
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($17771.66) unaffected.
+
+[04:20:19]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY 5B PRO (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 14863.05
+🛡️ Stop Loss: 14884.19
+🏆 Take Profit: 14835.57 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $17771.66 USD
+🏛️ Dealing Range: Macro Range: 27.7% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (6.0x ATR)
+📊 Trend: 4H BEARISH + 1H BEARISH | 2 Spikes (Energy: 6.0x ATR • Decelerated • Ignition Break)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[05:28:25]
+🔬 🟢 [MYTRADA INCUBATION OUTCOME — TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Strategy: Strategy 5B Pro (Paper)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Outcome: +1.3R (+$346.54 USD Paper Return)
+🎯 Entry: 14863.05 ➔ 🏆 TP: 14835.57
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($17771.66) unaffected.
+
+[06:26:28]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 🔬 INCUBATOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (0.42% clr ≥ 0.08%)
+• 48H Dealing Range: 96.6% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[12:00:11]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 11:00:11 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[12:00:13]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $17771.66 USD
+• Desk Allocation: $8885.83 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $266.57 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[13:14:57]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 12:14:57 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[13:14:58]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $17771.66 USD
+• Desk Allocation: $8885.83 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $266.57 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[14:16:14]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 13:16:13 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[14:16:14]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $17771.66 USD
+• Desk Allocation: $8885.83 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $266.57 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[15:50:12]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 14771.61
+🛡️ Stop Loss: 14795.37
+🏆 Take Profit: 14740.72 (+$346.54 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 11.22 Lots
+🛡️ Risk: -$266.57 USD (3.0%)
+💵 Account Equity: $17771.66 USD
+🏛️ Dealing Range: Macro Range: 20.9% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (2.2x ATR)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 2.2x ATR • Decelerated • Ignition Break) + 1x 5M Confirmation
+
+[16:30:14]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9221.88
+🛡️ Stop Loss: 9231.95
+🏆 Take Profit: 9208.79 (+$346.54 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 26.46 Lots
+🛡️ Risk: -$266.57 USD (3.0%)
+💵 Account Equity: $17771.66 USD
+🏛️ Dealing Range: Macro Range: 44.9% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 9222.63 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[16:50:12]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 15:50:12 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[16:50:13]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $17771.66 USD
+• Desk Allocation: $8885.83 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $266.57 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[16:51:58]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$346.54 USD (+1.3R)
+💵 New Balance: $18118.20 USD
+🎯 Entry: 9221.88 ➔ 🏆 TP: 9208.79
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[17:05:01]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 16:05:01 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[17:05:03]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $18118.20 USD
+• Desk Allocation: $9059.10 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $271.77 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[17:31:35]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Strategy: Strategy 5B Pro (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$346.54 USD (+1.3R)
+💵 New Balance: $18464.74 USD
+🎯 Entry: 14771.61 ➔ 🏆 TP: 14740.72
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[18:39:08]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM500 (Boom 500 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 🔴 QUARANTINED
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (0.08% clr ≥ 0.08%)
+• 48H Dealing Range: 56.1% (Inside [20%-80%] Zone)
+• Shift Trigger: 1H cleared 0.08% chop zone (0.08%)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[19:28:35]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 18:28:35 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[19:28:36]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $18464.74 USD
+• Desk Allocation: $9232.37 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $276.97 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[19:40:30]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 2485.63
+🛡️ Stop Loss: 2463.65
+🏆 Take Profit: 2514.20 (+$360.06 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 12.6 Lots
+🛡️ Risk: -$276.97 USD (3.0%)
+💵 Account Equity: $18464.74 USD
+🏛️ Dealing Range: Macro Range: 75.0% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (2.6x ATR)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 3 Spikes (Energy: 2.6x ATR • Decelerated • Ignition Break) + 1x 5M Confirmation
+
+[20:35:24]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY 5B PRO (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM500 (Boom 500 Index)
+Action: 🔴 SELL (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5681.27
+🛡️ Stop Loss: 5693.28
+🏆 Take Profit: 5665.65 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $18464.74 USD
+🛡️ Quarantine Reason: 2 Consecutive Losses with Thin Profit Buffer (-2.0R below 1.0R)
+⏳ Graduation Progress: 0 / 2 Paper Wins
+🏛️ Dealing Range: Macro Range: 45.1% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (3.2x ATR)
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 3.2x ATR • Decelerated • Ignition Break)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[20:37:21]
+🔬 🔴 [MYTRADA PAPER OUTCOME — STRATEGY 5B PRO (PAPER) — SL HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM500 (Boom 500 Index)
+Strategy: Strategy 5B Pro (Paper)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Outcome: -1.0R (-$276.97 USD Paper Loss)
+🔥 Entry: 5681.27 ➔ 🛡️ SL: 5693.28
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($18464.74) unaffected.
+
+[20:47:52]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Strategy: Strategy 5B Pro (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$360.06 USD (+1.3R)
+💵 New Balance: $18824.80 USD
+🎯 Entry: 2485.63 ➔ 🏆 TP: 2514.20
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[20:47:53]
+🎯 🟢 [MYTRADA DAILY PROFIT TARGET REACHED!]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Final Realized Today: +$1053.14 USD (+3.9R)
+🎯 Target Goal: +$1039.62 USD
+📊 Today's Record: 3W / 0L (100.0% WR)
+💵 Final Account Equity: $18824.80 USD
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+✂️ All active positions closed at market to lock in 100% of profits.
+🔒 Status: TRADING HALTED FOR THE DAY (0 Open Risk)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏳ Zero market exposure. Bot will automatically reset & resume tomorrow at 12:00 AM UTC. Send /resume to override now.
+
+[20:47:54]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM500 (Boom 500 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 🔴 QUARANTINED
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (0.14% clr ≥ 0.08%)
+• 48H Dealing Range: 52.6% (Inside [20%-80%] Zone)
+• Shift Trigger: 1H cleared 0.08% chop zone (0.14%)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[21:00:28]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9206.08
+🛡️ Stop Loss: 9213.03
+🏆 Take Profit: 9197.05 (+$367.08 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 40.66 Lots
+🛡️ Risk: -$282.37 USD (3.0%)
+💵 Account Equity: $18824.80 USD
+🏛️ Dealing Range: Macro Range: 43.1% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 9209.34 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[21:08:02]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$282.37 USD (-1.0R)
+💵 New Balance: $18542.43 USD
+🔥 Entry: 9206.08 ➔ 🛡️ SL: 9213.03
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[22:10:27]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9214.33
+🛡️ Stop Loss: 9223.79
+🏆 Take Profit: 9202.04 (+$361.58 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 29.41 Lots
+🛡️ Risk: -$278.14 USD (3.0%)
+💵 Account Equity: $18542.43 USD
+🏛️ Dealing Range: Macro Range: 48.5% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 9216.28 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[22:45:05]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$361.58 USD (+1.3R)
+💵 New Balance: $18904.01 USD
+🎯 Entry: 9214.33 ➔ 🏆 TP: 9202.04
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[22:47:04]
+👑 [MYTRADA DUAL-DESK LIVE DASHBOARD]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Total Account Equity: $18904.01 USD
+💰 Desk Allocation (50/50): $9452.00 USD each
+🛡️ Single Trade Risk: $283.56 USD (1.5% Equity / 3.0% Desk)
+🎯 Single Trade Reward: +$368.63 USD (+1.3R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 DESK 1: STRATEGY 5B PRO (🟢 LIVE)
+  ├ Realized Today: +$706.60 USD (+2.6R • 2W / 0L)
+  ├ Daily Target: +$908.43 USD (Need: +$201.83)
+  └ Daily Loss Floor: -$698.79 USD (Buffer: $1405.39)
+
+🔬 DESK 2: STRATEGY SMC (🟢 LIVE)
+  ├ Realized Today: +$425.75 USD (+1.6R • 2W / 1L)
+  ├ Daily Target: +$908.43 USD (Need: +$482.68)
+  └ Daily Loss Floor: -$698.79 USD (Buffer: $1124.54)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 COMBINED PERFORMANCE TODAY:
+  ├ Total PnL: +$1132.35 USD (+4.2R • 4W / 1L • 80.0% WR)
+  └ Master Emergency Valve: -$1397.58 USD (🟢 Healthy)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧠 GodEyes Memory Brain: 🟢 ACTIVE (SMC Premium/Discount Armor)
+📂 Active Positions: 0/3 Live Trade(s)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🤖 Engine State: 🎯 DAILY TARGET LOCKED (Resumes 12 AM)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏳ ACTIVE PAIR COOLDOWNS:
+• BOOM900: ⏳ Live (Strategy SMC) 59m cooldown (1 loss today)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[22:55:27]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 14748.17
+🛡️ Stop Loss: 14783.37
+🏆 Take Profit: 14702.41 (+$368.63 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 8.06 Lots
+🛡️ Risk: -$283.56 USD (3.0%)
+💵 Account Equity: $18904.01 USD
+🏛️ Dealing Range: Macro Range: 22.5% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (2.0x ATR)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 2.0x ATR • Decelerated • Ignition Break) + 1x 5M Confirmation
+
+[23:29:57]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 22:29:57 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[23:29:58]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $18904.01 USD
+• Desk Allocation: $9452.00 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $283.56 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[23:30:03]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY SMC (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM900 (Boom 900 Index)
+Action: 🔴 SELL (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9223.38
+🛡️ Stop Loss: 9233.22
+🏆 Take Profit: 9210.60 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $18904.01 USD
+🏛️ Dealing Range: Macro Range: 68.4% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 9227.00 (Absorption Rejection)
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[23:42:57]
+⚠️ 🔴 [MYTRADA SERVER ALERT — DISCONNECTED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Status: Signal Runner stopped or encountered an error.
+Reason: Manual stop (SIGINT)
+Timestamp: Fri, 20 Nov 2026 22:42:57 GMT
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛠️ PM2 will attempt auto-restart. If this persists, check VPS logs.
+
+[23:42:57]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $18904.01 USD
+• Desk Allocation: $9452.00 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $283.56 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
