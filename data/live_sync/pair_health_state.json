@@ -300,26 +300,26 @@
   "5B_CRASH300N": {
     "symbol": "CRASH300N",
     "strategy": "5B",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 2,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 14.800000000000004,
+    "weeklyNetR": 12.800000000000004,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 16,
-    "totalRealLosses": 6
+    "totalRealLosses": 8
   },
   "SMC_CRASH300N": {
     "symbol": "CRASH300N",
     "strategy": "SMC",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 2,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 2.9000000000000004,
+    "weeklyNetR": 0.9000000000000004,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 3,
-    "totalRealLosses": 1
+    "totalRealLosses": 3
   },
   "5B_CRASH500": {
     "symbol": "CRASH500",
@@ -413,11 +413,11 @@
     "strategy": "SMC",
     "consecutiveLosses": 0,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 0.9000000000000001,
+    "weeklyNetR": 2.2,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 3,
+    "totalRealWins": 4,
     "totalRealLosses": 3
   },
   "5B_CRASH150N": {
