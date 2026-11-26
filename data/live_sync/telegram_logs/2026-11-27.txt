@@ -1,0 +1,40 @@
+[00:00:23]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-11-26)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 5
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 3 Wins
+🔴 Losing Trades: 2 Losses
+📊 Win Rate: 60.0%
+🏆 Top Winning Pair (MVP): CRASH150N [1W / 0L (+$399.67)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $20496.26 USD
+💰 New Account Balance: $21072.14 USD
+📈 Net Realized PnL: +$575.88 USD (+1.9R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🔬 Strategy SMC [LIVE]:
+  • 3 Trades (2W / 1L • 66.7% WR)
+  • Realized PnL: +$487.96 USD (+1.6R)
+🚀 Strategy 5B Pro [LIVE]:
+  • 2 Trades (1W / 1L • 50.0% WR)
+  • Realized PnL: +$87.92 USD (+0.3R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 3 Trades (2W / 1L • 66.7% WR)
+  • Theoretical PnL: +$511.03 USD (+1.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 CRASH150N: 1 Trades (1W / 0L) • 100% WR • +$399.67 (+1.3R)
+🟢 CRASH300N: 2 Trades (1W / 1L) • 50% WR • +$87.92 (+0.3R)
+🟢 CRASH1000: 2 Trades (1W / 1L) • 50% WR • +$88.29 (+0.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — DAILY SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 3 Trades (2W / 1L • 66.7% WR)
+📈 Theoretical Net PnL: +$511.03 USD (+1.6R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🟢 CRASH150N: 3 Trades (2W / 1L) • +$511.03 (+1.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
