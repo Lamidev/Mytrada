@@ -1,0 +1,26 @@
+[00:00:21]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-11-28)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 5
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 2 Wins
+🔴 Losing Trades: 3 Losses
+📊 Win Rate: 40.0%
+🏆 Top Winning Pair (MVP): BOOM900 [1W / 1L (+$92.54)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $21994.12 USD
+💰 New Account Balance: $21841.83 USD
+📈 Net Realized PnL: -$152.29 USD (-0.4R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🔬 Strategy SMC [LIVE]:
+  • 5 Trades (2W / 3L • 40.0% WR)
+  • Realized PnL: -$152.29 USD (-0.4R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 BOOM900: 2 Trades (1W / 1L) • 50% WR • +$92.54 (+0.3R)
+🔴 BOOM1000: 1 Trades (0W / 1L) • 0% WR • -$336.34 (-1.0R)
+🟢 BOOM300N: 2 Trades (1W / 1L) • 50% WR • +$91.51 (+0.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+

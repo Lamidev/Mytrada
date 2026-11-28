@@ -796,9 +796,9 @@
   "CRASH900": {
     "name": "Crash 900 Index",
     "mode": "CRASH",
-    "pdh": 16816.722,
-    "pdl": 16396.3,
-    "rangeSpan": 420.4220000000023,
+    "pdh": 17495.116,
+    "pdl": 17082.599,
+    "rangeSpan": 412.51700000000346,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -900,7 +900,7 @@
         "rMultiple": -1
       }
     ],
-    "lastUpdated": 1792319785595
+    "lastUpdated": 1795878597387
   },
   "CRASH1000": {
     "name": "Crash 1000 Index",
