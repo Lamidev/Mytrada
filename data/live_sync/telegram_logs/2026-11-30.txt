@@ -1,0 +1,38 @@
+[00:00:26]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-11-29)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 2
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 2 Wins
+🔴 Losing Trades: 0 Losses
+📊 Win Rate: 100.0%
+🏆 Top Winning Pair (MVP): CRASH900 [2W / 0L (+$860.15)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $21841.83 USD
+💰 New Account Balance: $22701.98 USD
+📈 Net Realized PnL: +$860.15 USD (+2.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🚀 Strategy 5B Pro [LIVE]:
+  • 1 Trades (1W / 0L • 100.0% WR)
+  • Realized PnL: +$425.92 USD (+1.3R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 1 Trades (0W / 1L • 0.0% WR)
+  • Theoretical PnL: -$327.63 USD (-1.0R)
+🔬 Strategy SMC [LIVE]:
+  • 1 Trades (1W / 0L • 100.0% WR)
+  • Realized PnL: +$434.23 USD (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 CRASH900: 2 Trades (2W / 0L) • 100% WR • +$860.15 (+2.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — DAILY SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 1 Trades (0W / 1L • 0.0% WR)
+📈 Theoretical Net PnL: $-327.63 USD (-1.0R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🔴 CRASH150N: 1 Trades (0W / 1L) • -$327.63 (-1.0R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+

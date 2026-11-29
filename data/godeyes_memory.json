@@ -796,9 +796,9 @@
   "CRASH900": {
     "name": "Crash 900 Index",
     "mode": "CRASH",
-    "pdh": 17495.116,
-    "pdl": 17082.599,
-    "rangeSpan": 412.51700000000346,
+    "pdh": 17633.607,
+    "pdl": 17189.683,
+    "rangeSpan": 443.92399999999907,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -900,7 +900,7 @@
         "rMultiple": -1
       }
     ],
-    "lastUpdated": 1795878597387
+    "lastUpdated": 1795945770436
   },
   "CRASH1000": {
     "name": "Crash 1000 Index",
@@ -1046,18 +1046,18 @@
   "CRASH150N": {
     "name": "Crash 150 Index",
     "mode": "CRASH",
-    "pdh": 9532.72229,
-    "pdl": 9469.64132,
-    "rangeSpan": 63.08096999999907,
+    "pdh": 9506.91961,
+    "pdl": 9451.92892,
+    "rangeSpan": 54.99069000000054,
     "trendRegime": "BULLISH_MOMENTUM",
-    "healthRating": "🟡 ACTIVE",
+    "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 2,
-      "losses": 2,
-      "totalTrades": 4,
-      "winRate": 50,
-      "netR": 0.6,
-      "netUSD": 49.2
+      "losses": 3,
+      "totalTrades": 5,
+      "winRate": 40,
+      "netR": -0.4,
+      "netUSD": -32.8
     },
     "recentTrades": [
       {
@@ -1103,8 +1103,19 @@
         "rMultiple": 1.3,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "CRASH150N_BUY_5B_1795912200000",
+        "date": "2026-11-29T00:49:17.852Z",
+        "type": "bullish",
+        "entryPrice": 9486.94284,
+        "exitPrice": 9480.990757380498,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1795703371000
+    "lastUpdated": 1795913070127
   }
 }
