@@ -2,18 +2,18 @@
   "BOOM500": {
     "name": "Boom 500 Index",
     "mode": "BOOM",
-    "pdh": 5676.964,
-    "pdl": 5536.201,
-    "rangeSpan": 140.76299999999992,
+    "pdh": 5914.959,
+    "pdl": 5685.172,
+    "rangeSpan": 229.78700000000026,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 1,
-      "losses": 2,
-      "totalTrades": 3,
-      "winRate": 33.3,
-      "netR": -0.7,
-      "netUSD": -57.4
+      "losses": 3,
+      "totalTrades": 4,
+      "winRate": 25,
+      "netR": -1.7,
+      "netUSD": -139.4
     },
     "recentTrades": [
       {
@@ -48,9 +48,20 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM500_SELL_5B_1796062500000",
+        "date": "2026-11-30T18:37:06.635Z",
+        "type": "bearish",
+        "entryPrice": 5731.694,
+        "exitPrice": 5744.565274164761,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1795573171362
+    "lastUpdated": 1796063076730
   },
   "BOOM300N": {
     "name": "Boom 300 Index",
@@ -496,9 +507,9 @@
   "CRASH300N": {
     "name": "Crash 300 Index",
     "mode": "CRASH",
-    "pdh": 3177.025,
-    "pdl": 2829.508,
-    "rangeSpan": 347.5170000000003,
+    "pdh": 2681.225,
+    "pdl": 2313.632,
+    "rangeSpan": 367.59299999999985,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -610,7 +621,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1795663789067
+    "lastUpdated": 1796055278647
   },
   "CRASH500": {
     "name": "Crash 500 Index",
@@ -797,8 +808,8 @@
     "name": "Crash 900 Index",
     "mode": "CRASH",
     "pdh": 17633.607,
-    "pdl": 17189.683,
-    "rangeSpan": 443.92399999999907,
+    "pdl": 17242.688,
+    "rangeSpan": 390.9190000000017,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -900,7 +911,7 @@
         "rMultiple": -1
       }
     ],
-    "lastUpdated": 1795945770436
+    "lastUpdated": 1796043999363
   },
   "CRASH1000": {
     "name": "Crash 1000 Index",
@@ -1046,18 +1057,18 @@
   "CRASH150N": {
     "name": "Crash 150 Index",
     "mode": "CRASH",
-    "pdh": 9506.91961,
-    "pdl": 9451.92892,
-    "rangeSpan": 54.99069000000054,
+    "pdh": 9495.93257,
+    "pdl": 9430.46663,
+    "rangeSpan": 65.46594000000005,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 2,
-      "losses": 3,
-      "totalTrades": 5,
-      "winRate": 40,
-      "netR": -0.4,
-      "netUSD": -32.8
+      "losses": 5,
+      "totalTrades": 7,
+      "winRate": 28.6,
+      "netR": -2.4,
+      "netUSD": -196.8
     },
     "recentTrades": [
       {
@@ -1114,8 +1125,30 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "CRASH150N_BUY_5B_1796017200000",
+        "date": "2026-11-30T09:30:23.865Z",
+        "type": "bullish",
+        "entryPrice": 9473.97479,
+        "exitPrice": 9468.560296590364,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "CRASH150N_BUY_5B_1796034300000",
+        "date": "2026-11-30T16:53:15.650Z",
+        "type": "bullish",
+        "entryPrice": 9474.17453,
+        "exitPrice": 9465.646892117504,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1795913070127
+    "lastUpdated": 1796051083445
   }
 }

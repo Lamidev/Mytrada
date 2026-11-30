@@ -1,38 +1,5 @@
 [
   {
-    "setupId": "BOOM600_SELL_5B_1791773100000",
-    "symbol": "BOOM600",
-    "type": "bearish",
-    "entryPrice": 5114.987,
-    "exitPrice": 5103.59901309708,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 121.41,
-    "time": "2026-10-12T03:24:02.817Z"
-  },
-  {
-    "setupId": "BOOM600_SELL_5B_1791783900000",
-    "symbol": "BOOM600",
-    "type": "bearish",
-    "entryPrice": 5122.798,
-    "exitPrice": 5135.356195280587,
-    "outcome": "LOSS",
-    "rMultiple": -1,
-    "pnlUSD": -93.39,
-    "time": "2026-10-12T07:43:04.222Z"
-  },
-  {
-    "setupId": "CRASH1000_BUY_5B_1791810900000",
-    "symbol": "CRASH1000",
-    "type": "bullish",
-    "entryPrice": 6242.972,
-    "exitPrice": 6233.803296566374,
-    "outcome": "LOSS",
-    "rMultiple": -1,
-    "pnlUSD": -93.39,
-    "time": "2026-10-12T13:20:43.442Z"
-  },
-  {
     "setupId": "CRASH900_BUY_5B_1791802800000",
     "symbol": "CRASH900",
     "type": "bullish",
@@ -6022,5 +5989,47 @@
     "pnlUSD": -327.63,
     "strategy": "Strategy 5B Pro (Paper)",
     "time": "2026-11-29T00:49:17.848Z"
+  },
+  {
+    "setupId": "CRASH150N_BUY_5B_1796017200000",
+    "symbol": "CRASH150N",
+    "type": "bullish",
+    "entryPrice": 9473.97479,
+    "stopLoss": 9468.560296590364,
+    "takeProfit": 9481.013631432526,
+    "exitPrice": 9468.560296590364,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -355.43,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-11-30T09:30:23.848Z"
+  },
+  {
+    "setupId": "CRASH150N_BUY_5B_1796034300000",
+    "symbol": "CRASH150N",
+    "type": "bullish",
+    "entryPrice": 9474.17453,
+    "stopLoss": 9465.646892117504,
+    "takeProfit": 9485.260459247245,
+    "exitPrice": 9465.646892117504,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -346.3,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-11-30T16:53:15.637Z"
+  },
+  {
+    "setupId": "BOOM500_SELL_5B_1796062500000",
+    "symbol": "BOOM500",
+    "type": "bearish",
+    "entryPrice": 5731.694,
+    "stopLoss": 5744.565274164761,
+    "takeProfit": 5714.961343585811,
+    "exitPrice": 5744.565274164761,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -346.3,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-11-30T18:37:06.631Z"
   }
 ]
