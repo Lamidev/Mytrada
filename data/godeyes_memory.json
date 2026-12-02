@@ -2,18 +2,18 @@
   "BOOM500": {
     "name": "Boom 500 Index",
     "mode": "BOOM",
-    "pdh": 5914.959,
-    "pdl": 5685.172,
-    "rangeSpan": 229.78700000000026,
+    "pdh": 5909.601,
+    "pdl": 5756.289,
+    "rangeSpan": 153.3119999999999,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 1,
-      "losses": 3,
-      "totalTrades": 4,
-      "winRate": 25,
-      "netR": -1.7,
-      "netUSD": -139.4
+      "losses": 4,
+      "totalTrades": 5,
+      "winRate": 20,
+      "netR": -2.7,
+      "netUSD": -221.4
     },
     "recentTrades": [
       {
@@ -59,9 +59,20 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM500_SELL_5B_1796213700000",
+        "date": "2026-12-02T12:52:34.516Z",
+        "type": "bearish",
+        "entryPrice": 5766.419,
+        "exitPrice": 5778.727525288184,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1796063076730
+    "lastUpdated": 1796252083209
   },
   "BOOM300N": {
     "name": "Boom 300 Index",
@@ -643,7 +654,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796152789526
+    "lastUpdated": 1796196583279
   },
   "CRASH500": {
     "name": "Crash 500 Index",
