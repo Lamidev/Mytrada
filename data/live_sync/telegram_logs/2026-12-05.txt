@@ -1,0 +1,30 @@
+[00:00:03]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-12-04)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 9
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 5 Wins
+🔴 Losing Trades: 4 Losses
+📊 Win Rate: 55.6%
+🏆 Top Winning Pair (MVP): BOOM600 [3W / 1L (+$929.85)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $21206.93 USD
+💰 New Account Balance: $21978.58 USD
+📈 Net Realized PnL: +$771.65 USD (+2.5R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🚀 Strategy 5B Pro [LIVE]:
+  • 2 Trades (1W / 1L • 50.0% WR)
+  • Realized PnL: +$80.23 USD (+0.3R)
+🔬 Strategy SMC [LIVE]:
+  • 7 Trades (4W / 3L • 57.1% WR)
+  • Realized PnL: +$691.42 USD (+2.2R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🔴 CRASH300N: 3 Trades (1W / 2L) • 33% WR • -$248.07 (-0.7R)
+🟢 BOOM600: 4 Trades (3W / 1L) • 75% WR • +$929.85 (+2.9R)
+🔴 CRASH500: 1 Trades (0W / 1L) • 0% WR • -$330.51 (-1.0R)
+🟢 BOOM900: 1 Trades (1W / 0L) • 100% WR • +$420.38 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+

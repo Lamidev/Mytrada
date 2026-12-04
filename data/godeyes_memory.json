@@ -528,9 +528,9 @@
   "CRASH300N": {
     "name": "Crash 300 Index",
     "mode": "CRASH",
-    "pdh": 2646.321,
+    "pdh": 2685.543,
     "pdl": 2481.779,
-    "rangeSpan": 164.54199999999992,
+    "rangeSpan": 203.76400000000012,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -664,7 +664,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796338796552
+    "lastUpdated": 1796376154134
   },
   "CRASH500": {
     "name": "Crash 500 Index",

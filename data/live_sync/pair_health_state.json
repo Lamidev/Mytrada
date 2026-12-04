@@ -216,13 +216,13 @@
   "SMC_BOOM900": {
     "symbol": "BOOM900",
     "strategy": "SMC",
-    "consecutiveLosses": 1,
+    "consecutiveLosses": 0,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 8.700000000000001,
+    "weeklyNetR": 10.000000000000002,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 9,
+    "totalRealWins": 10,
     "totalRealLosses": 3
   },
   "5B_BOOM600": {
@@ -242,12 +242,12 @@
     "strategy": "SMC",
     "consecutiveLosses": 0,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 0.30000000000000004,
+    "weeklyNetR": 3.2,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 1,
-    "totalRealLosses": 1
+    "totalRealWins": 4,
+    "totalRealLosses": 2
   },
   "5B_BOOM1000": {
     "symbol": "BOOM1000",
@@ -300,14 +300,14 @@
   "5B_CRASH300N": {
     "symbol": "CRASH300N",
     "strategy": "5B",
-    "consecutiveLosses": 2,
+    "consecutiveLosses": 1,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 10.400000000000006,
+    "weeklyNetR": 10.700000000000006,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 18,
-    "totalRealLosses": 13,
+    "totalRealWins": 19,
+    "totalRealLosses": 14,
     "lastPaperWinEpoch": null,
     "lastPaperWinTriggerTime": null,
     "lastPaperWinClosedAt": null
@@ -315,14 +315,14 @@
   "SMC_CRASH300N": {
     "symbol": "CRASH300N",
     "strategy": "SMC",
-    "consecutiveLosses": 3,
+    "consecutiveLosses": 4,
     "consecutivePaperWins": 0,
-    "weeklyNetR": -0.09999999999999964,
+    "weeklyNetR": -1.0999999999999996,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 3,
-    "totalRealLosses": 4
+    "totalRealLosses": 5
   },
   "5B_CRASH500": {
     "symbol": "CRASH500",
@@ -339,14 +339,14 @@
   "SMC_CRASH500": {
     "symbol": "CRASH500",
     "strategy": "SMC",
-    "consecutiveLosses": 1,
+    "consecutiveLosses": 2,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 0.6000000000000001,
+    "weeklyNetR": -0.3999999999999999,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 2,
-    "totalRealLosses": 2
+    "totalRealLosses": 3
   },
   "5B_CRASH600": {
     "symbol": "CRASH600",
