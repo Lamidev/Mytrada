@@ -3166,5 +3166,53 @@
     "pnlR": 1.3,
     "confluenceScore": 10,
     "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "BOOM300N_SELL_6PRO_1796468400000",
+    "date": "2026-12-05",
+    "time": "2026-12-05T11:38:09.273Z",
+    "symbol": "BOOM300N",
+    "type": "SELL",
+    "entryPrice": 501.291,
+    "stopLoss": 505.0260377204765,
+    "takeProfit": 496.43545096338056,
+    "exitPrice": 496.43545096338056,
+    "outcome": "WIN",
+    "pnlUSD": 417.47,
+    "pnlR": 1.3,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "CRASH1000_BUY_6PRO_1796505300000",
+    "date": "2026-12-05",
+    "time": "2026-12-05T21:41:15.058Z",
+    "symbol": "CRASH1000",
+    "type": "BUY",
+    "entryPrice": 5547.729,
+    "stopLoss": 5542.344366665037,
+    "takeProfit": 5554.7290233354515,
+    "exitPrice": 5554.7290233354515,
+    "outcome": "WIN",
+    "pnlUSD": 425.62,
+    "pnlR": 1.3,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "BOOM150N_SELL_6PRO_1796506500000",
+    "date": "2026-12-05",
+    "time": "2026-12-05T22:11:12.978Z",
+    "symbol": "BOOM150N",
+    "type": "SELL",
+    "entryPrice": 9730.78243,
+    "stopLoss": 9735.293119086451,
+    "takeProfit": 9724.918534187613,
+    "exitPrice": 9735.293119086451,
+    "outcome": "LOSS",
+    "pnlUSD": -327.4,
+    "pnlR": -1,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
   }
 ]
