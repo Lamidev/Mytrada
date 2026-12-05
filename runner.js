@@ -242,6 +242,9 @@ function loadDynamicState() {
         data.isManuallyPaused = false;
         data.is5bPaused = false;
         data.is6proPaused = false;
+        const dynTargetUSD = currentTargets.dailyTargetUSD || defaultTarget || 908.43;
+        const dynMaxLossUSD = currentTargets.dailyMaxLossUSD || defaultMaxLoss || 698.79;
+        const dynMasterMaxLossUSD = parseFloat((dynMaxLossUSD * 1.5).toFixed(2));
         data.desk5b = {
           netUSD: 0,
           netR: 0,
@@ -249,8 +252,8 @@ function loadDynamicState() {
           losses: 0,
           consecutiveLosses: 0,
           pauseUntil: 0,
-          targetUSD: 908.43,
-          maxLossUSD: 698.79,
+          targetUSD: dynTargetUSD,
+          maxLossUSD: dynMaxLossUSD,
           targetLocked: false,
           lossLocked: false,
           isPaused: false
@@ -262,14 +265,14 @@ function loadDynamicState() {
           losses: 0,
           consecutiveLosses: 0,
           pauseUntil: 0,
-          targetUSD: 908.43,
-          maxLossUSD: 698.79,
+          targetUSD: dynTargetUSD,
+          maxLossUSD: dynMaxLossUSD,
           targetLocked: false,
           lossLocked: false,
           isPaused: false
         };
         data.masterAccount = {
-          maxDailyLossUSD: 1397.58,
+          maxDailyLossUSD: dynMasterMaxLossUSD,
           dailyLossLocked: false
         };
         saveDynamicState(data);
@@ -303,6 +306,10 @@ function loadDynamicState() {
       if (data.is5bPaused === undefined) data.is5bPaused = false;
       if (data.is6proPaused === undefined) data.is6proPaused = false;
       if (data.balanceAllocation === undefined) data.balanceAllocation = 0.50;
+      const liveTargetUSD = currentTargets.dailyTargetUSD || defaultTarget || 908.43;
+      const liveMaxLossUSD = currentTargets.dailyMaxLossUSD || defaultMaxLoss || 698.79;
+      const liveMasterMaxLossUSD = parseFloat((liveMaxLossUSD * 1.5).toFixed(2));
+      let deskMigrated = false;
       if (!data.desk5b) {
         data.desk5b = {
           netUSD: 0,
@@ -311,12 +318,17 @@ function loadDynamicState() {
           losses: 0,
           consecutiveLosses: 0,
           pauseUntil: 0,
-          targetUSD: 908.43,
-          maxLossUSD: 698.79,
+          targetUSD: liveTargetUSD,
+          maxLossUSD: liveMaxLossUSD,
           targetLocked: false,
           lossLocked: false,
           isPaused: false
         };
+        deskMigrated = true;
+      } else if (data.desk5b.targetUSD === 908.43 || data.desk5b.maxLossUSD === 698.79) {
+        data.desk5b.targetUSD = liveTargetUSD;
+        data.desk5b.maxLossUSD = liveMaxLossUSD;
+        deskMigrated = true;
       }
       if (!data.deskSMC) {
         data.deskSMC = {
@@ -326,19 +338,29 @@ function loadDynamicState() {
           losses: 0,
           consecutiveLosses: 0,
           pauseUntil: 0,
-          targetUSD: 908.43,
-          maxLossUSD: 698.79,
+          targetUSD: liveTargetUSD,
+          maxLossUSD: liveMaxLossUSD,
           targetLocked: false,
           lossLocked: false,
           isPaused: false
         };
+        deskMigrated = true;
+      } else if (data.deskSMC.targetUSD === 908.43 || data.deskSMC.maxLossUSD === 698.79) {
+        data.deskSMC.targetUSD = liveTargetUSD;
+        data.deskSMC.maxLossUSD = liveMaxLossUSD;
+        deskMigrated = true;
       }
       if (!data.masterAccount) {
         data.masterAccount = {
-          maxDailyLossUSD: 1397.58,
+          maxDailyLossUSD: liveMasterMaxLossUSD,
           dailyLossLocked: false
         };
+        deskMigrated = true;
+      } else if (data.masterAccount.maxDailyLossUSD === 1397.58) {
+        data.masterAccount.maxDailyLossUSD = liveMasterMaxLossUSD;
+        deskMigrated = true;
       }
+      if (deskMigrated) saveDynamicState(data);
       return data;
     } catch (e) {
       console.warn("[runner] Warning loading dynamic state:", e.message);
@@ -371,8 +393,8 @@ function loadDynamicState() {
       losses: 0,
       consecutiveLosses: 0,
       pauseUntil: 0,
-      targetUSD: 908.43,
-      maxLossUSD: 698.79,
+      targetUSD: defaultTarget || 908.43,
+      maxLossUSD: defaultMaxLoss || 698.79,
       targetLocked: false,
       lossLocked: false,
       isPaused: false
@@ -384,14 +406,14 @@ function loadDynamicState() {
       losses: 0,
       consecutiveLosses: 0,
       pauseUntil: 0,
-      targetUSD: 908.43,
-      maxLossUSD: 698.79,
+      targetUSD: defaultTarget || 908.43,
+      maxLossUSD: defaultMaxLoss || 698.79,
       targetLocked: false,
       lossLocked: false,
       isPaused: false
     },
     masterAccount: {
-      maxDailyLossUSD: 1397.58,
+      maxDailyLossUSD: parseFloat(((defaultMaxLoss || 698.79) * 1.5).toFixed(2)),
       dailyLossLocked: false
     }
   };
@@ -543,22 +565,17 @@ async function updatePairHealthOnLiveClose(symbol, outcome, stratId = '5B') {
     rec.weeklyNetR = (rec.weeklyNetR || 0) - 1.0;
     rec.totalRealLosses = (rec.totalRealLosses || 0) + 1;
 
-    // 🛡️ SMART 2-LOSS AUTO-QUARANTINE RULES (Strategy 5B Pro Only):
-    // Strategy SMC is a selective, low-frequency sniper engine (1-2 setups/day per universe).
-    // Pair quarantine is disabled for SMC to avoid banishing pairs for days;
-    // SMC is instead protected by Symbol Daily Limit (2 losses/day max) and Desk Max Loss Floor (-3.0R).
-    if (stratKey === 'SMC') {
-      savePairHealthState(pairHealthState);
-      return;
-    }
-
-    const isBufferThin = rec.weeklyNetR < 1.0;
+    // 🛡️ SMART AUTO-QUARANTINE RULES (Both 5B Pro & Strategy SMC):
+    // 5B Pro: 2 consecutive losses with weeklyNetR < 1.0R, or 3 consecutive losses.
+    // SMC: 2 consecutive losses with negative weeklyNetR (< 0.0R), or 3 consecutive losses.
+    const bufferThreshold = stratKey === 'SMC' ? 0.0 : 1.0;
+    const isBufferThin = rec.weeklyNetR < bufferThreshold;
     const shouldQuarantine = (rec.consecutiveLosses >= 2 && isBufferThin) || (rec.consecutiveLosses >= 3);
 
     if (shouldQuarantine && !rec.isQuarantined) {
       rec.isQuarantined = true;
       rec.quarantineReason = (rec.consecutiveLosses >= 2 && isBufferThin)
-        ? `2 Consecutive Losses with Thin Profit Buffer (${rec.weeklyNetR >= 0 ? '+' : ''}${rec.weeklyNetR.toFixed(1)}R below 1.0R)`
+        ? `2 Consecutive Losses with Thin Profit Buffer (${rec.weeklyNetR >= 0 ? '+' : ''}${rec.weeklyNetR.toFixed(1)}R below ${bufferThreshold.toFixed(1)}R)`
         : `3 Consecutive Losses (Hard Safety Floor)`;
       rec.quarantinedAt = new Date().toISOString();
       rec.consecutivePaperWins = 0;
@@ -729,8 +746,14 @@ async function recordTradeOutcomeToDesk(stratId, outcome, pnlUsd, pnlR) {
     await sendTelegramMessage(consecMsg).catch(() => null);
   }
 
-  // 2. Check Desk Daily Target (+$908.43 / +3.9R)
-  if (desk.targetUSD && desk.netUSD >= desk.targetUSD && !desk.targetLocked) {
+  // 2. Check Desk Daily Target (scales dynamically with weekly risk + R-multiple target)
+  const targetWinsLimit = dynamicState.targetWinsMultiplier || (config.CIRCUIT_BREAKER && config.CIRCUIT_BREAKER.TARGET_WINS_MULTIPLIER) || 3;
+  const targetRFloor = parseFloat((targetWinsLimit * (config.REWARD_RATIO || 1.3)).toFixed(1));
+  const isTargetReached = (desk.netUSD > 0) && (
+    (desk.targetUSD && desk.netUSD >= desk.targetUSD) ||
+    (typeof desk.netR === 'number' && desk.netR >= targetRFloor)
+  );
+  if (isTargetReached && !desk.targetLocked) {
     desk.targetLocked = true;
     saveDynamicState(dynamicState);
     const targetMsg = [
@@ -3084,7 +3107,7 @@ function detectStrategy5BSetup(ltfCandles, htf1hCandles, htf4hCandles, dailyCand
         spikesFound.push(b.high - b.low);
         cumulativeSpikeRange += (b.high - b.low);
         if (b.high > spikePeak) spikePeak = b.high;
-      } else if (spikesFound.length > 0) {
+      } else if (spikesFound.length > 0 || i >= 2) {
         break;
       }
     }
@@ -3093,8 +3116,11 @@ function detectStrategy5BSetup(ltfCandles, htf1hCandles, htf4hCandles, dailyCand
 
     // Metric 1: Energy Depletion (Cumulative spikes >= 2.0x ATR or Single Monster Spike >= 2.0x ATR)
     const isMonster = spikesFound.length === 1 && spikesFound[0] >= (atr * 2.0);
+    const isSuperMonster = spikesFound.length === 1 && spikesFound[0] >= (atr * 2.5);
     const isEnergyDepleted = cumulativeSpikeRange >= (atr * 2.0);
     if (!isMonster && !isEnergyDepleted) return null;
+    // Honor fast-index min_spikes (e.g. BOOM300N requires >= 2 spikes unless single >= 2.5x ATR monster)
+    if ((minSpikesRequired || 2) >= 3 && spikesFound.length < 2 && !isSuperMonster) return null;
 
     // Metric 2: Momentum Deceleration Guard (Spikes must be dying down, NOT accelerating)
     if (spikesFound.length >= 2) {
@@ -3190,7 +3216,7 @@ function detectStrategy5BSetup(ltfCandles, htf1hCandles, htf4hCandles, dailyCand
         crashesFound.push(b.high - b.low);
         cumulativeSpikeRange += (b.high - b.low);
         if (b.low < crashTrough) crashTrough = b.low;
-      } else if (crashesFound.length > 0) {
+      } else if (crashesFound.length > 0 || i >= 2) {
         break;
       }
     }
@@ -3199,8 +3225,11 @@ function detectStrategy5BSetup(ltfCandles, htf1hCandles, htf4hCandles, dailyCand
 
     // Metric 1: Energy Depletion (Cumulative crashes >= 2.0x ATR or Single Monster Crash >= 2.0x ATR)
     const isMonster = crashesFound.length === 1 && crashesFound[0] >= (atr * 2.0);
+    const isSuperMonster = crashesFound.length === 1 && crashesFound[0] >= (atr * 2.5);
     const isEnergyDepleted = cumulativeSpikeRange >= (atr * 2.0);
     if (!isMonster && !isEnergyDepleted) return null;
+    // Honor fast-index min_spikes (e.g. CRASH300N requires >= 2 spikes unless single >= 2.5x ATR monster)
+    if ((minSpikesRequired || 2) >= 3 && crashesFound.length < 2 && !isSuperMonster) return null;
 
     // Metric 2: Momentum Deceleration Guard (Crash spikes must be dying down, NOT accelerating)
     if (crashesFound.length >= 2) {
@@ -3360,6 +3389,7 @@ function detectStrategySMCSweepSetup(ltfCandles, htf1hCandles, htf4hCandles, dai
         sl: stopLoss,
         tp,
         slDistance: slDist,
+        atr,
         candleEpoch,
         htf4hTrend: lastH1Close >= lastH1Ema ? 'bullish' : 'bearish',
         htf1hTrend: 'bullish',
@@ -3396,6 +3426,7 @@ function detectStrategySMCSweepSetup(ltfCandles, htf1hCandles, htf4hCandles, dai
         sl: stopLoss,
         tp,
         slDistance: slDist,
+        atr,
         candleEpoch,
         htf4hTrend: lastH1Close <= lastH1Ema ? 'bearish' : 'bullish',
         htf1hTrend: 'bearish',
@@ -3575,8 +3606,8 @@ async function monitorMarket() {
       const utcMins = now.getUTCMinutes();
       const isMidnightBuffer = (utcHours === 0 && utcMins < 15);
 
-      // Strategy SMC is a selective, high-precision HTF sniper: all pairs trade 100% LIVE (no monitorOnly incubator, no quarantine)
-      const is6proPaper = isGlobalPaper || isMidnightBuffer || is6proLockedState || (dynamicState.mode6pro || 'PAPER') === 'PAPER';
+      // Strategy SMC respects per-pair auto-quarantine (3 consec losses or 2 consec losses with negative weeklyNetR)
+      const is6proPaper = isGlobalPaper || isMidnightBuffer || is6proLockedState || isSmcQuarantined || (dynamicState.mode6pro || 'PAPER') === 'PAPER';
       const is5bPaper = isGlobalPaper || isMidnightBuffer || is5bLockedState || is5bQuarantined || is5bMonitorOnly || (dynamicState.mode5b || 'PAPER') === 'PAPER';
       const isS6Paper = isGlobalPaper || isMidnightBuffer || is6proLockedState || is5bQuarantined || isS6MonitorOnly || (dynamicState.mode6 || 'PAPER') === 'PAPER';
 
