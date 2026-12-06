@@ -1,0 +1,25 @@
+[00:00:09]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-12-06)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 5
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 2 Wins
+🔴 Losing Trades: 3 Losses
+📊 Win Rate: 40.0%
+🏆 Top Winning Pair (MVP): CRASH600 [2W / 1L (+$506.05)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $21924.61 USD
+💰 New Account Balance: $21777.85 USD
+📈 Net Realized PnL: -$146.76 USD (-0.4R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🔬 Strategy SMC [LIVE]:
+  • 5 Trades (2W / 3L • 40.0% WR)
+  • Realized PnL: -$146.76 USD (-0.4R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🔴 BOOM600: 2 Trades (0W / 2L) • 0% WR • -$652.81 (-2.0R)
+🟢 CRASH600: 3 Trades (2W / 1L) • 67% WR • +$506.05 (+1.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+

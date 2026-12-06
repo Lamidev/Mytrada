@@ -40,3 +40,327 @@ Positions Closed: 7
 🟢 CRASH500: 1 Trades (1W / 0L) • +$415.73 (+1.3R)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+[00:00:35]
+🌅 [NEW TRADING DAY ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Starting Balance: $21924.61 USD
+🏦 Week Anchor Balance: $10920.92 USD
+🛡️ Trade Risk Model: 3.0% ($328.87 USD / trade anchored to week start)
+🎯 Daily Profit Target: +$1282.59 USD (Auto: 3 Wins • +3.9R Target)
+🛡️ Daily Max Loss Floor: -$986.61 USD (Auto: 3 Losses • -3.0R Floor)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 Market Structure Watchlist (0/12 Aligned):
+  • No pairs fully 1D+4H+1H aligned at rollover — hunting structure shifts.
+⏸️ Standby (12): BOOM500 (1D bullish/4H bullish/1H bullish), BOOM300N (1D bullish), BOOM900 (1D bullish/4H bullish), BOOM600 (1D bullish), BOOM1000 (1D bullish/4H bullish/1H bullish), BOOM150N (1D bullish/1H chop 0.01% (min 0.08%)), CRASH300N (1D bearish/4H bearish/1H bearish), CRASH500 (1D bearish/4H bearish/1H bearish), CRASH600 (1D bearish), CRASH900 (1D bearish/4H bearish/1H bearish), CRASH1000 (1D bearish/4H bearish), CRASH150N (1D bearish/4H bearish/1H bearish)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Target & Max Loss auto-calculated from weekly start balance. Send /target or /maxloss to override anytime.
+
+[00:00:36]
+👑 📊 [MYTRADA WEEKLY PERFORMANCE REPORT]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 43
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 19 Wins
+🔴 Losing Trades: 24 Losses
+📊 Win Rate: 44.2%
+🏆 Top Winning Pair (MVP): BOOM600 [3W / 1L (+$929.85)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Previous Week Start Balance: $21841.83 USD
+💰 New Account Balance: $21924.61 USD
+📈 Net Realized PnL: +$82.78 USD (+0.7R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📅 DAILY PERFORMANCE BREAKDOWN (ALL WEEK):
+• Mon (Nov 30): +$384.50 USD (+1.2R) • 4W / 4L (50% WR) 🟢 PROFIT
+• Tue (Dec 1): -$824.38 USD (-2.4R) • 2W / 5L (29% WR) 🛑 LOSS FLOOR
+• Wed (Dec 2): -$66.35 USD (-0.1R) • 3W / 4L (43% WR) 🛑 LOSS FLOOR
+• Thu (Dec 3): -$988.82 USD (-3.0R) • 0W / 3L (0% WR) 🛑 LOSS FLOOR
+• Fri (Dec 4): +$771.65 USD (+2.5R) • 5W / 4L (56% WR) 🟢 PROFIT
+• Sat (Dec 5): -$53.97 USD (-0.1R) • 3W / 4L (43% WR) 🛑 LOSS FLOOR
+• Sun (Dec 6): $0.00 USD (0.0R) • 0 Trades ⚪ NO TRADES
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🚀 Strategy 5B Pro [LIVE]:
+  • 16 Trades (6W / 10L • 37.5% WR)
+  • Realized PnL: -$783.44 USD (-2.2R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 7 Trades (2W / 5L • 28.6% WR)
+  • Theoretical PnL: -$827.76 USD (-2.4R)
+🔬 Strategy SMC [LIVE]:
+  • 27 Trades (13W / 14L • 48.1% WR)
+  • Realized PnL: +$866.22 USD (+2.9R)
+🔬 Strategy SMC [PAPER SANDBOX]:
+  • 3 Trades (2W / 1L • 66.7% WR)
+  • Theoretical PnL: +$482.96 USD (+1.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 CRASH900: 10 Trades (5W / 5L) • 50% WR • +$473.14 (+1.5R)
+🟢 BOOM900: 3 Trades (2W / 1L) • 67% WR • +$509.13 (+1.6R)
+🔴 CRASH500: 6 Trades (2W / 4L) • 33% WR • -$432.06 (-1.4R)
+🔴 CRASH300N: 10 Trades (2W / 8L) • 20% WR • -$1828.63 (-5.4R)
+🔴 BOOM500: 1 Trades (0W / 1L) • 0% WR • -$341.10 (-1.0R)
+🟢 BOOM150N: 6 Trades (3W / 3L) • 50% WR • +$269.80 (+0.9R)
+🟢 BOOM300N: 2 Trades (1W / 1L) • 50% WR • +$77.03 (+0.3R)
+🟢 BOOM600: 4 Trades (3W / 1L) • 75% WR • +$929.85 (+2.9R)
+🟢 CRASH1000: 1 Trades (1W / 0L) • 100% WR • +$425.62 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+👑 📈 [MYTRADA WEEKLY COMPOUNDING RE-ANCHOR]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Previous Week Start Balance: $21841.83 USD
+💰 New Week Account Balance: $21924.61 USD
+🎯 This Week's Fixed Trade Risk (3.0%): $657.74 USD / trade (SCALED UP)
+🏆 This Week's Target TP (1.3R): +$855.06 USD / win
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Position sizes locked for the upcoming week's trading sessions!
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — WEEKLY AUDIT SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 10 Trades (4W / 6L • 40.0% WR)
+📈 Theoretical Net PnL: $-344.80 USD (-0.8R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🔴 CRASH150N: 3 Trades (0W / 3L) • -$1029.36 (-3.0R)
+🔴 BOOM500: 2 Trades (0W / 2L) • -$666.62 (-2.0R)
+🔴 CRASH1000: 1 Trades (0W / 1L) • -$346.30 (-1.0R)
+🟢 CRASH300N: 2 Trades (2W / 0L) • +$868.22 (+2.6R)
+🟢 BOOM600: 1 Trades (1W / 0L) • +$413.53 (+1.3R)
+🟢 CRASH500: 1 Trades (1W / 0L) • +$415.73 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[00:00:37]
+👑 📊 [MYTRADA WEEKLY PERFORMANCE REPORT]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 43
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 19 Wins
+🔴 Losing Trades: 24 Losses
+📊 Win Rate: 44.2%
+🏆 Top Winning Pair (MVP): BOOM600 [3W / 1L (+$929.85)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Previous Week Start Balance: $21924.61 USD
+💰 New Account Balance: $21924.61 USD
+📈 Net Realized PnL: +$82.78 USD (+0.7R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📅 DAILY PERFORMANCE BREAKDOWN (ALL WEEK):
+• Mon (Nov 30): +$384.50 USD (+1.2R) • 4W / 4L (50% WR) 🟢 PROFIT
+• Tue (Dec 1): -$824.38 USD (-2.4R) • 2W / 5L (29% WR) 🛑 LOSS FLOOR
+• Wed (Dec 2): -$66.35 USD (-0.1R) • 3W / 4L (43% WR) 🛑 LOSS FLOOR
+• Thu (Dec 3): -$988.82 USD (-3.0R) • 0W / 3L (0% WR) 🛑 LOSS FLOOR
+• Fri (Dec 4): +$771.65 USD (+2.5R) • 5W / 4L (56% WR) 🟢 PROFIT
+• Sat (Dec 5): -$53.97 USD (-0.1R) • 3W / 4L (43% WR) 🛑 LOSS FLOOR
+• Sun (Dec 6): $0.00 USD (0.0R) • 0 Trades ⚪ NO TRADES
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🚀 Strategy 5B Pro [LIVE]:
+  • 16 Trades (6W / 10L • 37.5% WR)
+  • Realized PnL: -$783.44 USD (-2.2R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 7 Trades (2W / 5L • 28.6% WR)
+  • Theoretical PnL: -$827.76 USD (-2.4R)
+🔬 Strategy SMC [LIVE]:
+  • 27 Trades (13W / 14L • 48.1% WR)
+  • Realized PnL: +$866.22 USD (+2.9R)
+🔬 Strategy SMC [PAPER SANDBOX]:
+  • 3 Trades (2W / 1L • 66.7% WR)
+  • Theoretical PnL: +$482.96 USD (+1.6R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🟢 CRASH900: 10 Trades (5W / 5L) • 50% WR • +$473.14 (+1.5R)
+🟢 BOOM900: 3 Trades (2W / 1L) • 67% WR • +$509.13 (+1.6R)
+🔴 CRASH500: 6 Trades (2W / 4L) • 33% WR • -$432.06 (-1.4R)
+🔴 CRASH300N: 10 Trades (2W / 8L) • 20% WR • -$1828.63 (-5.4R)
+🔴 BOOM500: 1 Trades (0W / 1L) • 0% WR • -$341.10 (-1.0R)
+🟢 BOOM150N: 6 Trades (3W / 3L) • 50% WR • +$269.80 (+0.9R)
+🟢 BOOM300N: 2 Trades (1W / 1L) • 50% WR • +$77.03 (+0.3R)
+🟢 BOOM600: 4 Trades (3W / 1L) • 75% WR • +$929.85 (+2.9R)
+🟢 CRASH1000: 1 Trades (1W / 0L) • 100% WR • +$425.62 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+👑 🛡️ [MYTRADA WEEKLY COMPOUNDING RE-ANCHOR]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Previous Week Start Balance: $21924.61 USD
+💰 New Week Account Balance: $21924.61 USD
+🎯 This Week's Fixed Trade Risk (3.0%): $657.74 USD / trade (SCALED DOWN (PROTECTION))
+🏆 This Week's Target TP (1.3R): +$855.06 USD / win
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Position sizes locked for the upcoming week's trading sessions!
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — WEEKLY AUDIT SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 10 Trades (4W / 6L • 40.0% WR)
+📈 Theoretical Net PnL: $-344.80 USD (-0.8R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🔴 CRASH150N: 3 Trades (0W / 3L) • -$1029.36 (-3.0R)
+🔴 BOOM500: 2 Trades (0W / 2L) • -$666.62 (-2.0R)
+🔴 CRASH1000: 1 Trades (0W / 1L) • -$346.30 (-1.0R)
+🟢 CRASH300N: 2 Trades (2W / 0L) • +$868.22 (+2.6R)
+🟢 BOOM600: 1 Trades (1W / 0L) • +$413.53 (+1.3R)
+🟢 CRASH500: 1 Trades (1W / 0L) • +$415.73 (+1.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[01:50:13]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5556.85
+🛡️ Stop Loss: 5563.18
+🏆 Take Profit: 5548.61 (+$427.53 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 51.93 Lots
+🛡️ Risk: -$328.87 USD (3.0%)
+💵 Account Equity: $21924.61 USD
+🏛️ Dealing Range: Macro Range: 58.1% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 5559.97 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[01:53:24]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$328.87 USD (-1.0R)
+💵 New Balance: $21595.74 USD
+🔥 Entry: 5556.85 ➔ 🛡️ SL: 5563.18
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[08:55:03]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5551.64
+🛡️ Stop Loss: 5560.03
+🏆 Take Profit: 5540.72 (+$421.12 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 38.59 Lots
+🛡️ Risk: -$323.94 USD (3.0%)
+💵 Account Equity: $21595.74 USD
+🏛️ Dealing Range: Macro Range: 40.2% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 5552.58 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[08:58:03]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$323.94 USD (-1.0R)
+💵 New Balance: $21271.80 USD
+🔥 Entry: 5551.64 ➔ 🛡️ SL: 5560.03
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[08:58:03]
+🛑 🛡️ [SYMBOL DAILY LOSS LIMIT REACHED — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Engine: Strategy SMC
+Trigger: 2 consecutive live losses (2 total today).
+Action: Live trading paused on BOOM600 for Strategy SMC until 12:00 AM UTC to protect performance.
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Remaining healthy pairs and other engines continue scanning normally.
+
+[15:05:22]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 22028.60
+🛡️ Stop Loss: 22003.77
+🏆 Take Profit: 22060.88 (+$414.80 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 12.85 Lots
+🛡️ Risk: -$319.08 USD (3.0%)
+💵 Account Equity: $21271.80 USD
+🏛️ Dealing Range: Macro Range: 59.3% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 22024.51 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[15:27:32]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$414.80 USD (+1.3R)
+💵 New Balance: $21686.60 USD
+🎯 Entry: 22028.60 ➔ 🏆 TP: 22060.88
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[17:15:26]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 21955.59
+🛡️ Stop Loss: 21930.25
+🏆 Take Profit: 21988.53 (+$422.89 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 12.84 Lots
+🛡️ Risk: -$325.30 USD (3.0%)
+💵 Account Equity: $21686.60 USD
+🏛️ Dealing Range: Macro Range: 39.1% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 21946.90 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[17:45:39]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$325.30 USD (-1.0R)
+💵 New Balance: $21361.30 USD
+🔥 Entry: 21955.59 ➔ 🛡️ SL: 21930.25
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[21:35:11]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 21988.54
+🛡️ Stop Loss: 21963.28
+🏆 Take Profit: 22021.38 (+$416.55 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 12.68 Lots
+🛡️ Risk: -$320.42 USD (3.0%)
+💵 Account Equity: $21361.30 USD
+🏛️ Dealing Range: Macro Range: 29.5% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 21985.45 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[21:52:08]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$416.55 USD (+1.3R)
+💵 New Balance: $21777.85 USD
+🎯 Entry: 21988.54 ➔ 🏆 TP: 22021.38
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
