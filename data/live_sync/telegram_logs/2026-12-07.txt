@@ -23,3 +23,111 @@ Positions Closed: 5
 🟢 CRASH600: 3 Trades (2W / 1L) • 67% WR • +$506.05 (+1.6R)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+[00:00:30]
+🌅 [NEW TRADING DAY ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Starting Balance: $21777.85 USD
+🏦 Week Anchor Balance: $10962.31 USD
+🛡️ Trade Risk Model: 3.0% ($326.67 USD / trade anchored to week start)
+🎯 Daily Profit Target: +$1274.01 USD (Auto: 3 Wins • +3.9R Target)
+🛡️ Daily Max Loss Floor: -$980.01 USD (Auto: 3 Losses • -3.0R Floor)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 Market Structure Watchlist (0/12 Aligned):
+  • No pairs fully 1D+4H+1H aligned at rollover — hunting structure shifts.
+⏸️ Standby (12): BOOM500 (1D bullish/4H bullish/1H bullish), BOOM300N (1D bullish), BOOM900 (1D bullish/4H bullish/1H bullish), BOOM600 (1D bullish), BOOM1000 (1D bullish/4H bullish/1H bullish), BOOM150N (1D bullish/4H bullish/1H bullish), CRASH300N (1D bearish/4H bearish/1H bearish), CRASH500 (1D bearish/4H bearish/1H bearish), CRASH600 (1D bearish/1H bearish), CRASH900 (1D bearish/4H bearish/1H bearish), CRASH1000 (1D bearish/4H bearish/1H bearish), CRASH150N (1D bearish/4H bearish/1H bearish)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Target & Max Loss auto-calculated from weekly start balance. Send /target or /maxloss to override anytime.
+
+[07:55:10]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 22061.39
+🛡️ Stop Loss: 22027.07
+🏆 Take Profit: 22106.01 (+$424.67 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 9.52 Lots
+🛡️ Risk: -$326.67 USD (3.0%)
+💵 Account Equity: $21777.85 USD
+🏛️ Dealing Range: Macro Range: 47.0% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 22051.86 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[08:37:04]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$424.67 USD (+1.3R)
+💵 New Balance: $22202.52 USD
+🎯 Entry: 22061.39 ➔ 🏆 TP: 22106.01
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[13:55:21]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5540.52
+🛡️ Stop Loss: 5546.74
+🏆 Take Profit: 5532.45 (+$432.95 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 53.61 Lots
+🛡️ Risk: -$333.04 USD (3.0%)
+💵 Account Equity: $22202.52 USD
+🏛️ Dealing Range: Macro Range: 70.1% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 5542.99 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[14:09:18]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$432.95 USD (+1.3R)
+💵 New Balance: $22635.47 USD
+🎯 Entry: 5540.52 ➔ 🏆 TP: 5532.45
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[16:30:31]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5541.43
+🛡️ Stop Loss: 5550.14
+🏆 Take Profit: 5530.11 (+$441.39 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 38.99 Lots
+🛡️ Risk: -$339.53 USD (3.0%)
+💵 Account Equity: $22635.47 USD
+🏛️ Dealing Range: Macro Range: 70.9% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 5543.92 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[18:11:43]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$339.53 USD (-1.0R)
+💵 New Balance: $22295.94 USD
+🔥 Entry: 5541.43 ➔ 🛡️ SL: 5550.14
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
