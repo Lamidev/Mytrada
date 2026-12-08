@@ -23,3 +23,162 @@ Positions Closed: 3
 🟢 BOOM600: 2 Trades (1W / 1L) • 50% WR • +$93.42 (+0.3R)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+[00:00:32]
+🌅 [NEW TRADING DAY ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Starting Balance: $22295.94 USD
+🏦 Week Anchor Balance: $10962.31 USD
+🛡️ Trade Risk Model: 3.0% ($334.44 USD / trade anchored to week start)
+🎯 Daily Profit Target: +$1304.31 USD (Auto: 3 Wins • +3.9R Target)
+🛡️ Daily Max Loss Floor: -$1003.32 USD (Auto: 3 Losses • -3.0R Floor)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 Market Structure Watchlist (0/12 Aligned):
+  • No pairs fully 1D+4H+1H aligned at rollover — hunting structure shifts.
+⏸️ Standby (12): BOOM500 (1D bullish/4H bullish/1H chop 0.00% (min 0.08%)), BOOM300N (1D bullish/4H bullish/1H bullish), BOOM900 (1D bullish/4H bullish/1H bullish), BOOM600 (1D bullish), BOOM1000 (1D bullish/4H bullish/1H bullish), BOOM150N (1D bullish/4H bullish/1H bullish), CRASH300N (1D bearish/4H bearish), CRASH500 (1D bearish), CRASH600 (1D bearish/4H bearish/1H bearish), CRASH900 (1D bearish/4H bearish), CRASH1000 (1D bearish/4H bearish/1H chop 0.07% (min 0.08%)), CRASH150N (1D bearish/4H bearish/1H bearish)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Target & Max Loss auto-calculated from weekly start balance. Send /target or /maxloss to override anytime.
+
+[02:06:31]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (5.65% clr ≥ 0.08%)
+• 48H Dealing Range: 96.5% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: 4H 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[05:23:37]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (5.91% clr ≥ 0.08%)
+• 48H Dealing Range: 100.0% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: 4H 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[08:25:45]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (2.04% clr ≥ 0.08%)
+• 48H Dealing Range: 0.2% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BEARISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[11:25:51]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (1.75% clr ≥ 0.08%)
+• 48H Dealing Range: 10.4% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BEARISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[11:42:24]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (4.36% clr ≥ 0.08%)
+• 48H Dealing Range: 90.2% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: 4H 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[15:45:09]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (3.85% clr ≥ 0.08%)
+• 48H Dealing Range: 90.8% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: 4H 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[16:46:09]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH300N (Crash 300 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (3.85% clr ≥ 0.08%)
+• 48H Dealing Range: 91.7% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: 4H 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[19:26:16]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (1.29% clr ≥ 0.08%)
+• 48H Dealing Range: 10.7% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BEARISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[20:25:15]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM500 (Boom 500 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 🔴 QUARANTINED
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (2.15% clr ≥ 0.08%)
+• 48H Dealing Range: 0.0% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BEARISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+

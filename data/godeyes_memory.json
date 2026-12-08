@@ -2,9 +2,9 @@
   "BOOM500": {
     "name": "Boom 500 Index",
     "mode": "BOOM",
-    "pdh": 5909.601,
-    "pdl": 5754.537,
-    "rangeSpan": 155.0639999999994,
+    "pdh": 6115.382,
+    "pdl": 5806.647,
+    "rangeSpan": 308.7349999999997,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
@@ -72,7 +72,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796255683325
+    "lastUpdated": 1796768692036
   },
   "BOOM300N": {
     "name": "Boom 300 Index",
@@ -339,9 +339,9 @@
   "BOOM600": {
     "name": "Boom 600 Index",
     "mode": "BOOM",
-    "pdh": 5290.993,
-    "pdl": 5166.818,
-    "rangeSpan": 124.17500000000018,
+    "pdh": 5573.557,
+    "pdl": 5353.761,
+    "rangeSpan": 219.79599999999937,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -461,7 +461,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1792319777283
+    "lastUpdated": 1796764491526
   },
   "BOOM1000": {
     "name": "Boom 1000 Index",
@@ -528,9 +528,9 @@
   "CRASH300N": {
     "name": "Crash 300 Index",
     "mode": "CRASH",
-    "pdh": 2685.543,
-    "pdl": 2477.245,
-    "rangeSpan": 208.29800000000023,
+    "pdh": 2561.631,
+    "pdl": 2162.956,
+    "rangeSpan": 398.6749999999997,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -664,7 +664,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796425478198
+    "lastUpdated": 1796764794614
   },
   "CRASH500": {
     "name": "Crash 500 Index",
