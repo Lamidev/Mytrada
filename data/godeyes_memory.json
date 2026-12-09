@@ -3,8 +3,8 @@
     "name": "Boom 500 Index",
     "mode": "BOOM",
     "pdh": 6115.382,
-    "pdl": 5806.647,
-    "rangeSpan": 308.7349999999997,
+    "pdl": 5799.83,
+    "rangeSpan": 315.5519999999997,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
@@ -72,7 +72,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796768692036
+    "lastUpdated": 1796771693126
   },
   "BOOM300N": {
     "name": "Boom 300 Index",
@@ -339,9 +339,9 @@
   "BOOM600": {
     "name": "Boom 600 Index",
     "mode": "BOOM",
-    "pdh": 5573.557,
-    "pdl": 5353.761,
-    "rangeSpan": 219.79599999999937,
+    "pdh": 5520.006,
+    "pdl": 5320.901,
+    "rangeSpan": 199.10500000000047,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -461,7 +461,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796764491526
+    "lastUpdated": 1796856890847
   },
   "BOOM1000": {
     "name": "Boom 1000 Index",
@@ -664,7 +664,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1796764794614
+    "lastUpdated": 1796776562671
   },
   "CRASH500": {
     "name": "Crash 500 Index",
