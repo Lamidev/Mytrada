@@ -29,3 +29,458 @@ Positions Closed: 12
 🟢 CRASH600: 2 Trades (1W / 1L) • 50% WR • +$88.49 (+0.3R)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+[00:00:40]
+🌅 [NEW TRADING DAY ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Starting Balance: $22862.90 USD
+🏦 Week Anchor Balance: $10962.31 USD
+🛡️ Trade Risk Model: 3.0% ($342.94 USD / trade anchored to week start)
+🎯 Daily Profit Target: +$1337.46 USD (Auto: 3 Wins • +3.9R Target)
+🛡️ Daily Max Loss Floor: -$1028.82 USD (Auto: 3 Losses • -3.0R Floor)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 Market Structure Watchlist (1/12 Aligned):
+  • BOOM600 [SELL • 1H 0.43% • R:26%✓ • 💰 LIVE]
+⏸️ Standby (11): BOOM500 (1D bullish/4H bullish/1H bullish), BOOM300N (1D bullish/4H bullish/1H bullish), BOOM900 (1D bullish/4H bullish), BOOM1000 (1D bullish/4H bullish), BOOM150N (1D bullish/4H bullish/1H bullish), CRASH300N (1D bearish/4H bearish/1H bearish), CRASH500 (1D bearish), CRASH600 (1D bearish), CRASH900 (1D bearish/4H bearish/1H bearish), CRASH1000 (1D bearish/4H bearish/1H bearish), CRASH150N (1D bearish)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Target & Max Loss auto-calculated from weekly start balance. Send /target or /maxloss to override anytime.
+
+[01:01:14]
+🏆 🟢 [MYTRADA TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy 5B Pro (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Profit: +$445.82 USD (+1.3R)
+💵 New Balance: $23308.72 USD
+🎯 Entry: 5368.89 ➔ 🏆 TP: 5353.16
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Post-win cooldown active (60m).
+
+[02:10:30]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 16268.81
+🛡️ Stop Loss: 16284.28
+🏆 Take Profit: 16248.70 (+$454.52 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 22.6 Lots
+🛡️ Risk: -$349.63 USD (3.0%)
+💵 Account Equity: $23308.72 USD
+🏛️ Dealing Range: Macro Range: 74.4% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 16276.02 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[02:57:38]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 🔬 INCUBATOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (0.36% clr ≥ 0.08%)
+• 48H Dealing Range: 100.0% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[03:08:57]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$349.63 USD (-1.0R)
+💵 New Balance: $22959.09 USD
+🔥 Entry: 16268.81 ➔ 🛡️ SL: 16284.28
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[06:36:39]
+🚀 [MYTRADA SYSTEM ONLINE — DUAL-DESK LIVE ENGINE]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Strategy Engine: Dual-Desk Live Engine (5B Pro + Strategy SMC — 50/50 Allocation)
+• Execution Mode: Dual-Desk Live Trading (50/50 Equity Split)
+• Live Capital: $22959.09 USD
+• Desk Allocation: $11479.54 USD per engine
+• Universe: 12 Elite Pairs
+• Trade Risk: $344.39 USD (1.5% Equity / 3.0% Desk • 1:1.3 R:R)
+• Telegram Control: ACTIVE (Send /status, /strategy, /help)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ Strategy 5B Pro and Strategy SMC are actively scanning in parallel with independent circuit breakers!
+
+[06:37:04]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 🔬 INCUBATOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (0.26% clr ≥ 0.08%)
+• 48H Dealing Range: 89.3% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[09:00:16]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5332.50
+🛡️ Stop Loss: 5345.19
+🏆 Take Profit: 5316.00 (+$447.71 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 27.14 Lots
+🛡️ Risk: -$344.39 USD (3.0%)
+💵 Account Equity: $22959.09 USD
+🏛️ Dealing Range: Macro Range: 25.7% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (2.4x ATR)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 2.4x ATR • Decelerated • Ignition Break) + 1x 5M Confirmation
+
+[09:00:23]
+👑 🟢 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 22093.31
+🛡️ Stop Loss: 22065.21
+🏆 Take Profit: 22129.86 (+$447.71 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 12.25 Lots
+🛡️ Risk: -$344.39 USD (3.0%)
+💵 Account Equity: $22959.09 USD
+🏛️ Dealing Range: Macro Range: 53.7% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 22078.44 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[09:12:40]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy 5B Pro (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$344.39 USD (-1.0R)
+💵 New Balance: $22614.70 USD
+🔥 Entry: 5332.50 ➔ 🛡️ SL: 5345.19
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[09:50:47]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action Mode: 🔴 SELL ONLY (Bearish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BEARISH
+• 4H 50 EMA: BEARISH
+• 1H 50 EMA: BEARISH (0.12% clr ≥ 0.08%)
+• 48H Dealing Range: 53.5% (Inside [20%-80%] Zone)
+• Shift Trigger: 1H cleared 0.08% chop zone (0.12%)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[09:51:39]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$344.39 USD (-1.0R)
+💵 New Balance: $22270.31 USD
+🔥 Entry: 22093.31 ➔ 🛡️ SL: 22065.21
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[10:12:19]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 16269.92
+🛡️ Stop Loss: 16285.27
+🏆 Take Profit: 16249.96 (+$434.27 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 21.76 Lots
+🛡️ Risk: -$334.05 USD (3.0%)
+💵 Account Equity: $22270.31 USD
+🏛️ Dealing Range: Macro Range: 67.6% (Premium Sweep)
+💧 Liquidity Purge: 15M High Swept @ 16274.06 (Absorption Rejection)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 0 Spikes (Non-Spike SMC) + 1x 5M Confirmation
+
+[10:23:35]
+🛑 🛡️ [SYMBOL DAILY LOSS LIMIT REACHED — STRATEGY SMC]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Engine: Strategy SMC
+Trigger: 2 consecutive live losses (2 total today).
+Action: Live trading paused on BOOM1000 for Strategy SMC until 12:00 AM UTC to protect performance.
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Remaining healthy pairs and other engines continue scanning normally.
+
+[10:23:35]
+⚠️ 🛡️ [STRATEGY SMC CONSECUTIVE LOSS COOLDOWN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Trigger: 3 consecutive live losses hit on Strategy SMC.
+Action: Real trading paused on Strategy SMC for 120 minutes (2h) to let market settle.
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+👑 The other desk remains completely independent & active! Send /resume to override.
+
+[10:23:35]
+🛑 🔒 [STRATEGY SMC — DAILY MAX LOSS REACHED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Desk Net Loss: -$1028.07 USD (-3.0R)
+🛑 Max Loss Floor: -$1028.82 USD (3 Live Losses)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Action: Circuit breaker engaged! Live trading halted for Strategy SMC until midnight UTC to protect capital. (Other desk continues normally if within limits).
+
+[10:23:36]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM1000 (Boom 1000 Index)
+Strategy: Strategy SMC (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$334.05 USD (-1.0R)
+💵 New Balance: $21936.26 USD
+🔥 Entry: 16269.92 ➔ 🛡️ SL: 16285.27
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[11:45:26]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY SMC (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH500 (Crash 500 Index)
+Action: 🟢 BUY (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 2846.88
+🛡️ Stop Loss: 2841.62
+🏆 Take Profit: 2853.72 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $21936.26 USD
+🏛️ Dealing Range: Macro Range: 46.9% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 2845.58 (Absorption Rejection)
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[12:26:29]
+🔬 🟢 [MYTRADA PAPER OUTCOME — STRATEGY SMC (PAPER) — TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH500 (Crash 500 Index)
+Strategy: Strategy SMC (Paper)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Outcome: +1.3R (+$427.75 USD Paper Return)
+🎯 Entry: 2846.88 ➔ 🏆 TP: 2853.72
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($21936.26) unaffected.
+
+[13:45:04]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY SMC (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Action: 🟢 BUY (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 22060.39
+🛡️ Stop Loss: 22026.41
+🏆 Take Profit: 22104.58 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $21936.26 USD
+🏛️ Dealing Range: Macro Range: 44.6% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 22043.62 (Absorption Rejection)
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[14:05:04]
+🔬 🟢 [MYTRADA PAPER OUTCOME — STRATEGY SMC (PAPER) — TP HIT (+1.3R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH600 (Crash 600 Index)
+Strategy: Strategy SMC (Paper)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Outcome: +1.3R (+$427.75 USD Paper Return)
+🎯 Entry: 22060.39 ➔ 🏆 TP: 22104.58
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($21936.26) unaffected.
+
+[14:37:39]
+📡 🟢 [PAIR NOW MONITORED — STRUCTURE ALIGNED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH500 (Crash 500 Index)
+Action Mode: 🟢 BUY ONLY (Bullish Trend)
+Pool Status: 💰 LIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Metrics Met:
+• Daily 50 EMA: BULLISH
+• 4H 50 EMA: BULLISH
+• 1H 50 EMA: BULLISH (1.40% clr ≥ 0.08%)
+• 48H Dealing Range: 100.0% (Outside [20%-80%] — awaiting pullback)
+• Shift Trigger: Daily 50 EMA flipped BULLISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 Actively scanning 5M chart for spike exhaustion setups.
+
+[15:30:06]
+👑 🔴 [MYTRADA SIGNAL — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Action: 🔴 SELL (Market)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 5328.82
+🛡️ Stop Loss: 5340.94
+🏆 Take Profit: 5313.08 (+$427.75 USD • 1:1.3 R:R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 Lot Size: 27.16 Lots
+🛡️ Risk: -$329.04 USD (3.0%)
+💵 Account Equity: $21936.26 USD
+🏛️ Dealing Range: Macro Range: 22.8% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (4.9x ATR)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Trend: 4H BEARISH + 1H BEARISH | 1 Spikes (Energy: 4.9x ATR • Decelerated • Ignition Break) + 1x 5M Confirmation
+
+[16:14:27]
+⚠️ 🛡️ [MYTRADA AUTO-QUARANTINE ACTIVATED — STRATEGY 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Engine: Strategy 5B Pro
+Trigger: 2 Consecutive Losses with Thin Profit Buffer (-0.6R below 1.0R)
+Action: Demoted to Paper Test Mode for Strategy 5B Pro ($0 Real Risk)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Pair Record (Strategy 5B Pro): 18W / 24L (-0.6R)
+💵 Live Account Balance Protected: $21936.26 USD
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 Bot will safely forward-test this pair in paper sandbox until it scores 2 winning paper setups, or send /unquarantine BOOM600 5b to override.
+
+[16:14:27]
+🛑 🛡️ [SYMBOL DAILY LOSS LIMIT REACHED — 5B PRO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Engine: 5B Pro
+Trigger: 2 consecutive live losses (2 total today).
+Action: Live trading paused on BOOM600 for 5B Pro until 12:00 AM UTC to protect performance.
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Remaining healthy pairs and other engines continue scanning normally.
+
+[16:14:27]
+🔴 🛡️ [MYTRADA STOP LOSS HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: BOOM600 (Boom 600 Index)
+Strategy: Strategy 5B Pro (Live Real Money)
+Direction: 🔴 SELL
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Loss: -$329.04 USD (-1.0R)
+💵 New Balance: $21607.22 USD
+🔥 Entry: 5328.82 ➔ 🛡️ SL: 5340.94
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛡️ Defensive cooldown active (60m).
+
+[16:14:29]
+🛑 🛡️ [MYTRADA DAILY MAX LOSS SHIELD ACTIVATED]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Final Realized Today: -$1255.68 USD (-3.7R)
+🛡️ Max Loss Floor: -$1028.82 USD
+📊 Today's Record: 1W / 5L (16.7% WR)
+💵 Preserved Account Equity: $21607.22 USD
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+✂️ All active positions closed at market to eliminate floating risk.
+🛑 Status: TRADING HALTED FOR THE DAY (Capital Preserved)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏳ Zero market exposure. Bot will automatically reset & resume tomorrow at 12:00 AM UTC. Send /resume to override now.
+
+[19:40:27]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY SMC (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action: 🟢 BUY (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9441.73
+🛡️ Stop Loss: 9438.17
+🏆 Take Profit: 9446.35 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $21607.22 USD
+🏛️ Dealing Range: Macro Range: 58.3% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 9441.32 (Absorption Rejection)
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[19:45:23]
+🔬 🔴 [MYTRADA INCUBATION OUTCOME — SL HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Strategy: Strategy SMC (Paper)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Outcome: -1.0R (-$324.11 USD Paper Loss)
+🔥 Entry: 9441.73 ➔ 🛡️ SL: 9438.17
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($21607.22) unaffected.
+
+[23:00:28]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY 5B PRO (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action: 🟢 BUY (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9441.23
+🛡️ Stop Loss: 9435.65
+🏆 Take Profit: 9448.47 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $21607.22 USD
+🏛️ Dealing Range: Macro Range: 78.9% (5B Pro SMC Corridor [20%-80%])
+💧 Liquidity Purge: Energy Exhaustion (3.6x ATR)
+📊 Trend: 4H BULLISH + 1H BULLISH | 3 Spikes (Energy: 3.6x ATR • Decelerated • Ignition Break)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[23:10:28]
+🔬 🟡 [MYTRADA FORWARD TEST — STRATEGY SMC (PAPER)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Action: 🟢 BUY (Paper Forward Test)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Entry: 9438.33
+🛡️ Stop Loss: 9435.05
+🏆 Take Profit: 9442.60 (1:1.3 R:R Target)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Execution Mode: Paper Sandbox ($0 Real Risk)
+💵 Live Balance Protected: $21607.22 USD
+🏛️ Dealing Range: Macro Range: 43.9% (Discount Sweep)
+💧 Liquidity Purge: 15M Low Swept @ 9437.52 (Absorption Rejection)
+📊 Trend: 4H BULLISH + 1H BULLISH | 0 Spikes (Non-Spike SMC)
+🔬 Tracking live forward outcome to evaluate against backtest metrics.
+
+[23:40:48]
+🔬 🔴 [MYTRADA INCUBATION OUTCOME — SL HIT (-1.0R)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Asset: CRASH150N (Crash 150 Index)
+Strategy: Strategy 5B Pro (Paper)
+Direction: 🟢 BUY
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💸 Outcome: -1.0R (-$324.11 USD Paper Loss)
+🔥 Entry: 9441.23 ➔ 🛡️ SL: 9435.65
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper trade closed. Real account equity ($21607.22) unaffected.
+
