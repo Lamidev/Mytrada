@@ -84,11 +84,11 @@
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 3,
-      "losses": 5,
-      "totalTrades": 8,
-      "winRate": 37.5,
-      "netR": -1.1,
-      "netUSD": -90.2
+      "losses": 6,
+      "totalTrades": 9,
+      "winRate": 33.3,
+      "netR": -2.1,
+      "netUSD": -172.2
     },
     "recentTrades": [
       {
@@ -155,6 +155,17 @@
         "exitPrice": 437.3986931082007,
         "outcome": "WIN",
         "rMultiple": 1.3,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM300N_SELL_6PRO_1797115200000",
+        "date": "2026-12-12T23:08:32.592Z",
+        "type": "bearish",
+        "entryPrice": 503.102,
+        "exitPrice": 505.89213395976793,
+        "outcome": "LOSS",
+        "rMultiple": -1,
         "rangePct": null,
         "spikes": null
       }
@@ -339,18 +350,18 @@
   "BOOM600": {
     "name": "Boom 600 Index",
     "mode": "BOOM",
-    "pdh": 5428.557,
-    "pdl": 5299.324,
-    "rangeSpan": 129.23300000000017,
+    "pdh": 5573.367,
+    "pdl": 5369.876,
+    "rangeSpan": 203.49099999999999,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
       "wins": 7,
-      "losses": 6,
-      "totalTrades": 13,
-      "winRate": 53.8,
-      "netR": 3.1,
-      "netUSD": 254.2
+      "losses": 7,
+      "totalTrades": 14,
+      "winRate": 50,
+      "netR": 2.1,
+      "netUSD": 172.2
     },
     "recentTrades": [
       {
@@ -459,9 +470,20 @@
         "rMultiple": 1.3,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM600_SELL_6PRO_1797192900000",
+        "date": "2026-12-13T20:41:19.821Z",
+        "type": "bearish",
+        "entryPrice": 5435.234,
+        "exitPrice": 5442.993400878997,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1796913273920
+    "lastUpdated": 1797185833295
   },
   "BOOM1000": {
     "name": "Boom 1000 Index",
@@ -669,9 +691,9 @@
   "CRASH500": {
     "name": "Crash 500 Index",
     "mode": "CRASH",
-    "pdh": 2918.303,
-    "pdl": 2817.426,
-    "rangeSpan": 100.87699999999995,
+    "pdh": 2935.093,
+    "pdl": 2840.389,
+    "rangeSpan": 94.70399999999972,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -829,7 +851,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1797113988929
+    "lastUpdated": 1797196187825
   },
   "CRASH600": {
     "name": "Crash 600 Index",
