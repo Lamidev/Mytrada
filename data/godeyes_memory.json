@@ -361,18 +361,18 @@
   "BOOM600": {
     "name": "Boom 600 Index",
     "mode": "BOOM",
-    "pdh": 5522.938,
+    "pdh": 5455.897,
     "pdl": 5302.054,
-    "rangeSpan": 220.88400000000001,
+    "rangeSpan": 153.84299999999985,
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
-      "wins": 9,
-      "losses": 8,
-      "totalTrades": 17,
-      "winRate": 52.9,
-      "netR": 3.7,
-      "netUSD": 303.4
+      "wins": 10,
+      "losses": 10,
+      "totalTrades": 20,
+      "winRate": 50,
+      "netR": 3,
+      "netUSD": 246
     },
     "recentTrades": [
       {
@@ -525,9 +525,42 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM600_SELL_5B_1797303000000",
+        "date": "2026-12-15T04:18:59.042Z",
+        "type": "bearish",
+        "entryPrice": 5371.326,
+        "exitPrice": 5357.475127382762,
+        "outcome": "WIN",
+        "rMultiple": 1.3,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM600_SELL_5B_1797317700000",
+        "date": "2026-12-15T07:53:00.499Z",
+        "type": "bearish",
+        "entryPrice": 5353.434,
+        "exitPrice": 5363.046485190629,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM600_SELL_5B_1797325800000",
+        "date": "2026-12-15T09:20:19.588Z",
+        "type": "bearish",
+        "entryPrice": 5355.404,
+        "exitPrice": 5368.138804147043,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1797278983788
+    "lastUpdated": 1797326383554
   },
   "BOOM1000": {
     "name": "Boom 1000 Index",
@@ -757,9 +790,9 @@
   "CRASH500": {
     "name": "Crash 500 Index",
     "mode": "CRASH",
-    "pdh": 2954.504,
-    "pdl": 2857.724,
-    "rangeSpan": 96.77999999999975,
+    "pdh": 2977.171,
+    "pdl": 2872.378,
+    "rangeSpan": 104.79299999999967,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -928,7 +961,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1797248252609
+    "lastUpdated": 1797373785017
   },
   "CRASH600": {
     "name": "Crash 600 Index",
@@ -1240,9 +1273,9 @@
   "CRASH150N": {
     "name": "Crash 150 Index",
     "mode": "CRASH",
-    "pdh": 9494.00062,
-    "pdl": 9433.81077,
-    "rangeSpan": 60.18985000000066,
+    "pdh": 9470.71001,
+    "pdl": 9438.91115,
+    "rangeSpan": 31.798860000000786,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
@@ -1398,6 +1431,6 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1797097487324
+    "lastUpdated": 1797316486305
   }
 }
