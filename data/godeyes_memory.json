@@ -9,11 +9,11 @@
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 1,
-      "losses": 4,
-      "totalTrades": 5,
-      "winRate": 20,
-      "netR": -2.7,
-      "netUSD": -221.4
+      "losses": 5,
+      "totalTrades": 6,
+      "winRate": 16.7,
+      "netR": -3.7,
+      "netUSD": -303.4
     },
     "recentTrades": [
       {
@@ -66,6 +66,17 @@
         "type": "bearish",
         "entryPrice": 5766.419,
         "exitPrice": 5778.727525288184,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM500_SELL_6PRO_1797537900000",
+        "date": "2026-12-17T20:11:52.692Z",
+        "type": "bearish",
+        "entryPrice": 6410.013,
+        "exitPrice": 6421.569028595823,
         "outcome": "LOSS",
         "rMultiple": -1,
         "rangePct": null,
@@ -812,9 +823,9 @@
   "CRASH500": {
     "name": "Crash 500 Index",
     "mode": "CRASH",
-    "pdh": 3029.111,
-    "pdl": 2879.005,
-    "rangeSpan": 150.10599999999977,
+    "pdh": 3069.026,
+    "pdl": 2962.2,
+    "rangeSpan": 106.82600000000002,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -983,7 +994,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1797456592980
+    "lastUpdated": 1797538488105
   },
   "CRASH600": {
     "name": "Crash 600 Index",
