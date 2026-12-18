@@ -168,14 +168,14 @@
   "SMC_BOOM500": {
     "symbol": "BOOM500",
     "strategy": "SMC",
-    "consecutiveLosses": 1,
+    "consecutiveLosses": 2,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 2.5,
+    "weeklyNetR": 1.5,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 5,
-    "totalRealLosses": 4
+    "totalRealLosses": 5
   },
   "5B_BOOM300N": {
     "symbol": "BOOM300N",
@@ -297,14 +297,14 @@
   "SMC_BOOM150N": {
     "symbol": "BOOM150N",
     "strategy": "SMC",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 1,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 11.200000000000001,
+    "weeklyNetR": 10.200000000000001,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 14,
-    "totalRealLosses": 7
+    "totalRealLosses": 8
   },
   "5B_CRASH300N": {
     "symbol": "CRASH300N",
@@ -339,14 +339,14 @@
   "5B_CRASH500": {
     "symbol": "CRASH500",
     "strategy": "5B",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 2,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 13.000000000000004,
+    "weeklyNetR": 11.000000000000004,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 20,
-    "totalRealLosses": 13
+    "totalRealLosses": 15
   },
   "SMC_CRASH500": {
     "symbol": "CRASH500",
@@ -407,11 +407,11 @@
     "strategy": "SMC",
     "consecutiveLosses": 0,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 2.9000000000000004,
+    "weeklyNetR": 5.5,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 3,
+    "totalRealWins": 5,
     "totalRealLosses": 1
   },
   "5B_CRASH1000": {
@@ -453,13 +453,13 @@
   "SMC_CRASH150N": {
     "symbol": "CRASH150N",
     "strategy": "SMC",
-    "consecutiveLosses": 2,
+    "consecutiveLosses": 3,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 0.20000000000000018,
-    "isQuarantined": false,
-    "quarantineReason": null,
-    "quarantinedAt": null,
+    "weeklyNetR": -0.7999999999999998,
+    "isQuarantined": true,
+    "quarantineReason": "2 Consecutive Losses with Thin Profit Buffer (-0.8R below 0.0R)",
+    "quarantinedAt": "2026-12-18T20:02:18.326Z",
     "totalRealWins": 4,
-    "totalRealLosses": 5
+    "totalRealLosses": 6
   }
 }
