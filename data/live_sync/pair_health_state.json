@@ -454,12 +454,15 @@
     "symbol": "CRASH150N",
     "strategy": "SMC",
     "consecutiveLosses": 3,
-    "consecutivePaperWins": 0,
+    "consecutivePaperWins": 1,
     "weeklyNetR": -0.7999999999999998,
     "isQuarantined": true,
     "quarantineReason": "2 Consecutive Losses with Thin Profit Buffer (-0.8R below 0.0R)",
     "quarantinedAt": "2026-12-18T20:02:18.326Z",
     "totalRealWins": 4,
-    "totalRealLosses": 6
+    "totalRealLosses": 6,
+    "lastPaperWinEpoch": 1797708900000,
+    "lastPaperWinTriggerTime": 1797709292538,
+    "lastPaperWinClosedAt": 1797712663532
   }
 }
