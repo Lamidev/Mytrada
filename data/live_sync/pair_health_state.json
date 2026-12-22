@@ -211,27 +211,27 @@
     "symbol": "BOOM900",
     "strategy": "5B",
     "consecutiveLosses": 3,
-    "consecutivePaperWins": 1,
+    "consecutivePaperWins": 0,
     "weeklyNetR": 9.500000000000004,
     "isQuarantined": true,
     "quarantineReason": "3 Consecutive Losses (Hard Safety Floor)",
     "quarantinedAt": "2026-11-04T00:38:41.648Z",
     "totalRealWins": 15,
     "totalRealLosses": 10,
-    "lastPaperWinEpoch": 1797742800000,
-    "lastPaperWinTriggerTime": 1797743122333,
-    "lastPaperWinClosedAt": 1797745152400
+    "lastPaperWinEpoch": null,
+    "lastPaperWinTriggerTime": null,
+    "lastPaperWinClosedAt": null
   },
   "SMC_BOOM900": {
     "symbol": "BOOM900",
     "strategy": "SMC",
-    "consecutiveLosses": 1,
+    "consecutiveLosses": 0,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 9.600000000000003,
+    "weeklyNetR": 10.900000000000004,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 12,
+    "totalRealWins": 13,
     "totalRealLosses": 6
   },
   "5B_BOOM600": {
@@ -346,14 +346,14 @@
   "5B_CRASH500": {
     "symbol": "CRASH500",
     "strategy": "5B",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 1,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 12.300000000000004,
+    "weeklyNetR": 13.900000000000006,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
-    "totalRealWins": 21,
-    "totalRealLosses": 15
+    "totalRealWins": 23,
+    "totalRealLosses": 16
   },
   "SMC_CRASH500": {
     "symbol": "CRASH500",
@@ -385,17 +385,17 @@
   "SMC_CRASH600": {
     "symbol": "CRASH600",
     "strategy": "SMC",
-    "consecutiveLosses": 3,
-    "consecutivePaperWins": 1,
+    "consecutiveLosses": 0,
+    "consecutivePaperWins": 0,
     "weeklyNetR": 0.20000000000000018,
-    "isQuarantined": true,
-    "quarantineReason": "3 Consecutive Losses (Hard Safety Floor)",
-    "quarantinedAt": "2026-12-20T08:58:08.089Z",
+    "isQuarantined": false,
+    "quarantineReason": null,
+    "quarantinedAt": null,
     "totalRealWins": 4,
     "totalRealLosses": 5,
-    "lastPaperWinEpoch": 1797800100000,
-    "lastPaperWinTriggerTime": 1797800431242,
-    "lastPaperWinClosedAt": 1797802703142
+    "lastPaperWinEpoch": null,
+    "lastPaperWinTriggerTime": null,
+    "lastPaperWinClosedAt": null
   },
   "5B_CRASH900": {
     "symbol": "CRASH900",
@@ -439,14 +439,14 @@
   "SMC_CRASH1000": {
     "symbol": "CRASH1000",
     "strategy": "SMC",
-    "consecutiveLosses": 0,
+    "consecutiveLosses": 1,
     "consecutivePaperWins": 0,
-    "weeklyNetR": 0.7999999999999998,
+    "weeklyNetR": -0.20000000000000018,
     "isQuarantined": false,
     "quarantineReason": null,
     "quarantinedAt": null,
     "totalRealWins": 6,
-    "totalRealLosses": 7,
+    "totalRealLosses": 8,
     "lastPaperWinEpoch": null,
     "lastPaperWinTriggerTime": null,
     "lastPaperWinClosedAt": null
