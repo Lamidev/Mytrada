@@ -1,60 +1,5 @@
 [
   {
-    "setupId": "CRASH1000_BUY_5B_1792234200000",
-    "symbol": "CRASH1000",
-    "type": "bullish",
-    "entryPrice": 6223.616,
-    "exitPrice": 6233.909096353416,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 121.41,
-    "time": "2026-10-17T12:05:14.397Z"
-  },
-  {
-    "setupId": "CRASH900_BUY_5B_1792255200000",
-    "symbol": "CRASH900",
-    "type": "bullish",
-    "entryPrice": 16585.744,
-    "exitPrice": 16563.174368858672,
-    "outcome": "LOSS",
-    "rMultiple": -1,
-    "pnlUSD": -93.39,
-    "time": "2026-10-17T17:45:39.578Z"
-  },
-  {
-    "setupId": "CRASH300N_BUY_5B_1792263600000",
-    "symbol": "CRASH300N",
-    "type": "bullish",
-    "entryPrice": 2469.669,
-    "exitPrice": 2489.9084673788643,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 121.41,
-    "time": "2026-10-17T19:32:47.434Z"
-  },
-  {
-    "setupId": "CRASH300N_BUY_5B_1792285200000",
-    "symbol": "CRASH300N",
-    "type": "bullish",
-    "entryPrice": 2484.565,
-    "exitPrice": 2508.8293616356673,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 159.06,
-    "time": "2026-10-18T01:35:17.407Z"
-  },
-  {
-    "setupId": "CRASH1000_BUY_5B_1792291200000",
-    "symbol": "CRASH1000",
-    "type": "bullish",
-    "entryPrice": 6255.258,
-    "exitPrice": 6263.331291267859,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 159.06,
-    "time": "2026-10-18T03:05:39.402Z"
-  },
-  {
     "setupId": "CRASH300N_BUY_5B_1792295100000",
     "symbol": "CRASH300N",
     "type": "bullish",
@@ -6238,5 +6183,75 @@
     "pnlUSD": -385.07,
     "strategy": "Strategy 5B Pro (Paper)",
     "time": "2026-12-24T19:19:17.949Z"
+  },
+  {
+    "setupId": "BOOM900_SELL_5B_1798157700000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9182.44,
+    "stopLoss": 9193.269644930006,
+    "takeProfit": 9168.361461590994,
+    "exitPrice": 9168.361461590994,
+    "outcome": "WIN",
+    "rMultiple": 1.3,
+    "pnlUSD": 500.59,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-12-25T00:42:57.263Z"
+  },
+  {
+    "setupId": "BOOM900_SELL_5B_1798162500000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9171.382,
+    "stopLoss": 9184.851078224183,
+    "takeProfit": 9153.872198308562,
+    "exitPrice": 9184.851078224183,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -385.07,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-12-25T01:51:27.166Z"
+  },
+  {
+    "setupId": "BOOM900_SELL_5B_1798176300000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9180.277,
+    "stopLoss": 9193.958499047916,
+    "takeProfit": 9162.491051237708,
+    "exitPrice": 9193.958499047916,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -379.3,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-12-25T06:12:26.581Z"
+  },
+  {
+    "setupId": "CRASH150N_BUY_5B_1798195800000",
+    "symbol": "CRASH150N",
+    "type": "bullish",
+    "entryPrice": 9473.10287,
+    "stopLoss": 9466.676878317388,
+    "takeProfit": 9481.456659187397,
+    "exitPrice": 9481.456659187397,
+    "outcome": "WIN",
+    "rMultiple": 1.3,
+    "pnlUSD": 493.09,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-12-25T15:41:10.748Z"
+  },
+  {
+    "setupId": "CRASH150N_BUY_5B_1798225500000",
+    "symbol": "CRASH150N",
+    "type": "bullish",
+    "entryPrice": 9477.42281,
+    "stopLoss": 9471.214755753901,
+    "takeProfit": 9485.493280519928,
+    "exitPrice": 9485.493280519928,
+    "outcome": "WIN",
+    "rMultiple": 1.3,
+    "pnlUSD": 493.09,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2026-12-25T21:15:09.004Z"
   }
 ]

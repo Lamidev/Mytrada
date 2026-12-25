@@ -4942,5 +4942,21 @@
     "pnlR": -1,
     "confluenceScore": 10,
     "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "BOOM900_SELL_6PRO_1798164900000",
+    "date": "2026-12-25",
+    "time": "2026-12-25T02:29:34.559Z",
+    "symbol": "BOOM900",
+    "type": "SELL",
+    "entryPrice": 9181.764,
+    "stopLoss": 9191.342919300041,
+    "takeProfit": 9169.311404909946,
+    "exitPrice": 9191.342919300041,
+    "outcome": "LOSS",
+    "pnlUSD": -385.07,
+    "pnlR": -1,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
   }
 ]

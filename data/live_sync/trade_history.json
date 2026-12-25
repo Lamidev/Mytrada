@@ -23228,5 +23228,26 @@
     "aiVisionVerdict": "TAKE",
     "aiVisionReason": "Pure Quantitative Momentum Guard Execution",
     "aiVisionConfidence": 1
+  },
+  {
+    "setupId": "BOOM900_SELL_6PRO_1798164900000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9181.764,
+    "stopLoss": 9191.342919300041,
+    "takeProfit": 9169.311404909946,
+    "confluenceScore": 10,
+    "signalTime": "2026-12-25T02:20:04.859Z",
+    "status": "CLOSED",
+    "triggeredTime": "2026-12-25T02:20:04.876Z",
+    "closedTime": "2026-12-25T02:29:34.559Z",
+    "outcome": "LOSS",
+    "exitPrice": 9191.342919300041,
+    "pnlUSD": -385.07,
+    "pnlR": -1,
+    "strategy": "Strategy SMC",
+    "aiVisionVerdict": "TAKE",
+    "aiVisionReason": "Pure Quantitative Momentum Guard Execution",
+    "aiVisionConfidence": 1
   }
 ]
