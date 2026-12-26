@@ -667,30 +667,45 @@ async function updatePairHealthOnPaperClose(symbol, outcome, trade = null, strat
 }
 
 function manualSetQuarantine(symbol, isQuarantined, reason = 'Manual update via Telegram', stratTarget = 'ALL') {
-  if (!config.SYMBOLS[symbol]) {
-    return { success: false, error: `Symbol ${symbol} not in configured universe.` };
+  const isAll = String(symbol || '').toUpperCase() === 'ALL';
+  let targetSymbols = [];
+  if (isAll) {
+    // Only apply to core monitored pairs — leave monitorOnly incubator pairs (e.g. BOOM150N, CRASH150N) untouched
+    targetSymbols = Object.keys(config.SYMBOLS).filter(sym => !config.SYMBOLS[sym].monitorOnly);
+  } else {
+    if (!config.SYMBOLS[symbol]) {
+      return { success: false, error: `Symbol ${symbol} not in configured universe.` };
+    }
+    targetSymbols = [symbol];
   }
+
   const sUpper = String(stratTarget || 'ALL').toUpperCase();
   let strats = ['5B', 'SMC'];
   if (sUpper.includes('5B')) strats = ['5B'];
   else if (sUpper.includes('SMC') || sUpper.includes('6PRO') || sUpper.includes('SWEEP')) strats = ['SMC'];
 
-  for (const s of strats) {
-    const rec = getPairHealth(symbol, s);
-    rec.isQuarantined = isQuarantined;
-    if (isQuarantined) {
-      rec.quarantineReason = reason;
-      rec.quarantinedAt = new Date().toISOString();
-      rec.consecutivePaperWins = 0;
-    } else {
-      rec.consecutiveLosses = 0;
-      rec.consecutivePaperWins = 0;
-      rec.quarantineReason = null;
-      rec.quarantinedAt = null;
+  for (const sym of targetSymbols) {
+    for (const s of strats) {
+      const rec = getPairHealth(sym, s);
+      rec.isQuarantined = isQuarantined;
+      if (isQuarantined) {
+        rec.quarantineReason = reason;
+        rec.quarantinedAt = new Date().toISOString();
+        rec.consecutiveLosses = 0;
+        rec.consecutivePaperWins = 0;
+        rec.lastPaperWinEpoch = null;
+        rec.lastPaperWinTriggerTime = null;
+        rec.lastPaperWinClosedAt = null;
+      } else {
+        rec.consecutiveLosses = 0;
+        rec.consecutivePaperWins = 0;
+        rec.quarantineReason = null;
+        rec.quarantinedAt = null;
+      }
     }
   }
   savePairHealthState(pairHealthState);
-  return { success: true };
+  return { success: true, symbols: targetSymbols };
 }
 
 async function recordTradeOutcomeToDesk(stratId, outcome, pnlUsd, pnlR) {
@@ -3373,12 +3388,11 @@ function detectStrategySMCSweepSetup(ltfCandles, htf1hCandles, htf4hCandles, dai
     if (sweptLow && isBullishCandle) {
       const sweepExtreme = Math.min(c0.low, c1.low);
       const entry = c0.close;
-      // 🛡️ Adaptive SMC Buffer: 0.6x ATR buffer with a 0.8x ATR floor for messy market noise protection
-      let slDist = (entry - sweepExtreme) + (atr * 0.6);
-      if (slDist < (atr * 0.8)) slDist = atr * 0.8;
+      // 👑 Reverted to Nov 4 Proven SMC Buffer (0.3x ATR): tight SL keeps 1:1.3 TP reachable before random counter-spikes
+      const stopLoss = sweepExtreme - (atr * 0.3);
+      const slDist = entry - stopLoss;
       if (slDist <= 0 || slDist > atr * 5.0) return null;
 
-      const stopLoss = entry - slDist;
       const tp = entry + (slDist * 1.3);
 
       return {
@@ -3410,12 +3424,11 @@ function detectStrategySMCSweepSetup(ltfCandles, htf1hCandles, htf4hCandles, dai
     if (sweptHigh && isBearishCandle) {
       const sweepExtreme = Math.max(c0.high, c1.high);
       const entry = c0.close;
-      // 🛡️ Adaptive SMC Buffer: 0.6x ATR buffer with a 0.8x ATR floor for messy market noise protection
-      let slDist = (sweepExtreme - entry) + (atr * 0.6);
-      if (slDist < (atr * 0.8)) slDist = atr * 0.8;
+      // 👑 Reverted to Nov 4 Proven SMC Buffer (0.3x ATR): tight SL keeps 1:1.3 TP reachable before random counter-spikes
+      const stopLoss = sweepExtreme + (atr * 0.3);
+      const slDist = stopLoss - entry;
       if (slDist <= 0 || slDist > atr * 5.0) return null;
 
-      const stopLoss = entry + slDist;
       const tp = entry - (slDist * 1.3);
 
       return {
@@ -3588,8 +3601,8 @@ async function monitorMarket() {
       // For 5B Pro and Strategy 6, respect symConfig.monitorOnly (BOOM150N, CRASH150N, BOOM1000 in incubator)
       const is5bMonitorOnly = Boolean(symConfig.monitorOnly);
       const isS6MonitorOnly = Boolean(symConfig.monitorOnly);
-      // For Strategy SMC (6PRO), BOOM150N and CRASH150N are promoted to active pairs (not incubator / monitorOnly)
-      const is6proMonitorOnly = Boolean(symConfig.monitorOnly && symbol !== 'BOOM150N' && symbol !== 'CRASH150N');
+      // All strategies respect symConfig.monitorOnly (keeps BOOM150N & CRASH150N restricted to Paper/Incubation)
+      const is6proMonitorOnly = Boolean(symConfig.monitorOnly);
 
       // Independent circuit breaker locks & independent desk consecutive loss cooldowns
       const masterLocked = Boolean(dynamicState.masterAccount && dynamicState.masterAccount.dailyLossLocked);
@@ -3606,8 +3619,8 @@ async function monitorMarket() {
       const utcMins = now.getUTCMinutes();
       const isMidnightBuffer = (utcHours === 0 && utcMins < 15);
 
-      // Strategy SMC respects per-pair auto-quarantine (3 consec losses or 2 consec losses with negative weeklyNetR)
-      const is6proPaper = isGlobalPaper || isMidnightBuffer || is6proLockedState || isSmcQuarantined || (dynamicState.mode6pro || 'PAPER') === 'PAPER';
+      // Strategy SMC respects per-pair auto-quarantine and monitorOnly incubator restriction (Core 10 pairs Live)
+      const is6proPaper = isGlobalPaper || isMidnightBuffer || is6proLockedState || isSmcQuarantined || is6proMonitorOnly || (dynamicState.mode6pro || 'PAPER') === 'PAPER';
       const is5bPaper = isGlobalPaper || isMidnightBuffer || is5bLockedState || is5bQuarantined || is5bMonitorOnly || (dynamicState.mode5b || 'PAPER') === 'PAPER';
       const isS6Paper = isGlobalPaper || isMidnightBuffer || is6proLockedState || is5bQuarantined || isS6MonitorOnly || (dynamicState.mode6 || 'PAPER') === 'PAPER';
 

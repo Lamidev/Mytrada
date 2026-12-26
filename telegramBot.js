@@ -1277,7 +1277,12 @@ async function handleCommand(rawText, handlers) {
         const res = handlers.quarantinePair(sym, reason, stratTarget);
         if (res && res.success) {
           const stratLabel = stratTarget === '5b' ? 'Strategy 5B Pro' : (stratTarget === 'smc' || stratTarget === 'sweep' ? 'Strategy SMC' : 'Both Engines');
-          await sendTelegramMessage(`🚨 <b>[PAIR QUARANTINED — ${stratLabel.toUpperCase()}]</b>\n<code>${sym}</code> demoted to <b>Paper Test Mode ($0 Real Risk) for ${stratLabel}</b>.\nReason: <i>${reason}</i>`);
+          if (sym === 'ALL') {
+            const listStr = (res.symbols || []).join(', ');
+            await sendTelegramMessage(`🚨 <b>[FRESH START QUARANTINE — ${stratLabel.toUpperCase()}]</b>\nAll <b>${(res.symbols || []).length} core pairs</b> placed into <b>Paper Test Mode ($0 Real Risk)</b>:\n<code>${listStr}</code>\n\n🔬 <i>Incubator pairs (150N) remain untouched in Incubator. Each pair must score 2 consecutive paper wins on distinct setups to graduate to Live.</i>\nReason: <i>${reason}</i>`);
+          } else {
+            await sendTelegramMessage(`🚨 <b>[PAIR QUARANTINED — ${stratLabel.toUpperCase()}]</b>\n<code>${sym}</code> demoted to <b>Paper Test Mode ($0 Real Risk) for ${stratLabel}</b>.\nReason: <i>${reason}</i>`);
+          }
         } else {
           await sendTelegramMessage(`⚠️ Error quarantining pair: ${res ? res.error : 'Unknown'}`);
         }
@@ -1297,7 +1302,12 @@ async function handleCommand(rawText, handlers) {
         const res = handlers.unquarantinePair(sym, stratTarget);
         if (res && res.success) {
           const stratLabel = stratTarget === '5b' ? 'Strategy 5B Pro' : (stratTarget === 'smc' || stratTarget === 'sweep' ? 'Strategy SMC' : 'Both Engines');
-          await sendTelegramMessage(`🏆 🟢 <b>[PAIR RESTORED TO LIVE — ${stratLabel.toUpperCase()}]</b>\n<code>${sym}</code> is now restored to <b>Live Real Trading for ${stratLabel}</b>! Consecutive loss counters reset.`);
+          if (sym === 'ALL') {
+            const listStr = (res.symbols || []).join(', ');
+            await sendTelegramMessage(`🏆 🟢 <b>[ALL CORE PAIRS RESTORED TO LIVE — ${stratLabel.toUpperCase()}]</b>\nRestored <b>${(res.symbols || []).length} pairs</b>: <code>${listStr}</code>\nConsecutive loss counters reset.`);
+          } else {
+            await sendTelegramMessage(`🏆 🟢 <b>[PAIR RESTORED TO LIVE — ${stratLabel.toUpperCase()}]</b>\n<code>${sym}</code> is now restored to <b>Live Real Trading for ${stratLabel}</b>! Consecutive loss counters reset.`);
+          }
         } else {
           await sendTelegramMessage(`⚠️ Error restoring pair: ${res ? res.error : 'Unknown'}`);
         }
