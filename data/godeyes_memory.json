@@ -252,18 +252,18 @@
   "BOOM900": {
     "name": "Boom 900 Index",
     "mode": "BOOM",
-    "pdh": 9292.349,
-    "pdl": 9098.118,
-    "rangeSpan": 194.23099999999977,
+    "pdh": 9247.499,
+    "pdl": 9114.209,
+    "rangeSpan": 133.28999999999905,
     "trendRegime": "BEARISH_MOMENTUM",
-    "healthRating": "🟡 ACTIVE",
+    "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 13,
-      "losses": 14,
-      "totalTrades": 28,
-      "winRate": 48.1,
-      "netR": 2.9,
-      "netUSD": 237.8
+      "losses": 16,
+      "totalTrades": 30,
+      "winRate": 44.8,
+      "netR": 0.9,
+      "netUSD": 73.8
     },
     "recentTrades": [
       {
@@ -519,9 +519,31 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM900_SELL_5B_1798245300000",
+        "date": "2026-12-26T00:40:49.405Z",
+        "type": "bearish",
+        "entryPrice": 9183.175,
+        "exitPrice": 9195.885627594747,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM900_SELL_5B_1798269300000",
+        "date": "2026-12-26T10:39:13.296Z",
+        "type": "bearish",
+        "entryPrice": 9165.014,
+        "exitPrice": 9179.846440952837,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1798178666562
+    "lastUpdated": 1798280693274
   },
   "BOOM600": {
     "name": "Boom 600 Index",
@@ -800,12 +822,12 @@
     "trendRegime": "BEARISH_MOMENTUM",
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
-      "wins": 0,
-      "losses": 3,
-      "totalTrades": 3,
-      "winRate": 0,
-      "netR": -3,
-      "netUSD": -246
+      "wins": 1,
+      "losses": 4,
+      "totalTrades": 5,
+      "winRate": 20,
+      "netR": -2.7,
+      "netUSD": -221.4
     },
     "recentTrades": [
       {
@@ -836,6 +858,28 @@
         "type": "bearish",
         "entryPrice": 9658.24495,
         "exitPrice": 9663.793539992817,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM150N_SELL_6PRO_1798242900000",
+        "date": "2026-12-26T00:30:30.792Z",
+        "type": "bearish",
+        "entryPrice": 9726.85275,
+        "exitPrice": 9719.927051135577,
+        "outcome": "WIN",
+        "rMultiple": 1.3,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM150N_SELL_6PRO_1798284300000",
+        "date": "2026-12-26T12:01:34.574Z",
+        "type": "bearish",
+        "entryPrice": 9726.57383,
+        "exitPrice": 9729.481716406628,
         "outcome": "LOSS",
         "rMultiple": -1,
         "rangePct": null,
@@ -1010,9 +1054,9 @@
   "CRASH500": {
     "name": "Crash 500 Index",
     "mode": "CRASH",
-    "pdh": 3071.185,
-    "pdl": 2977.911,
-    "rangeSpan": 93.27399999999989,
+    "pdh": 2998.63,
+    "pdl": 2903.704,
+    "rangeSpan": 94.92599999999993,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "👑 ELITE MVP RUNNER",
     "stats": {
@@ -1214,7 +1258,7 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1798045195472
+    "lastUpdated": 1798283999223
   },
   "CRASH600": {
     "name": "Crash 600 Index",
@@ -1603,9 +1647,9 @@
   "CRASH150N": {
     "name": "Crash 150 Index",
     "mode": "CRASH",
-    "pdh": 9488.86614,
+    "pdh": 9555.3785,
     "pdl": 9443.65012,
-    "rangeSpan": 45.216019999999844,
+    "rangeSpan": 111.72838000000047,
     "trendRegime": "BULLISH_MOMENTUM",
     "healthRating": "🟡 ACTIVE",
     "stats": {
@@ -1959,6 +2003,6 @@
         "spikes": null
       }
     ],
-    "lastUpdated": 1798228189637
+    "lastUpdated": 1798325981299
   }
 }
