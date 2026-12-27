@@ -1,0 +1,44 @@
+[00:00:14]
+👑 📅 [MYTRADA DAILY PERFORMANCE REPORT (2026-12-27)]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+Strategy: Dual-Desk Suite (Strategy 5B Pro Live + Strategy SMC Live)
+Positions Closed: 2
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 Winning Trades: 0 Wins
+🔴 Losing Trades: 2 Losses
+📊 Win Rate: 0.0%
+🏆 Top Winning Pair (MVP): Balanced
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+💵 Yesterday's Start Balance: $24835.42 USD
+💰 New Account Balance: $24095.95 USD
+📈 Net Realized PnL: -$739.47 USD (-2.0R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ STRATEGY PERFORMANCE BREAKDOWN:
+🔬 Strategy SMC [LIVE]:
+  • 1 Trades (0W / 1L • 0.0% WR)
+  • Realized PnL: -$372.53 USD (-1.0R)
+🔬 Strategy SMC [PAPER SANDBOX]:
+  • 4 Trades (1W / 3L • 25.0% WR)
+  • Theoretical PnL: -$636.63 USD (-1.7R)
+🚀 Strategy 5B Pro [LIVE]:
+  • 1 Trades (0W / 1L • 0.0% WR)
+  • Realized PnL: -$366.94 USD (-1.0R)
+🚀 Strategy 5B Pro [PAPER SANDBOX]:
+  • 5 Trades (2W / 3L • 40.0% WR)
+  • Theoretical PnL: -$150.69 USD (-0.4R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 PAIRS TRADED BREAKDOWN:
+🔴 BOOM1000: 1 Trades (0W / 1L) • 0% WR • -$372.53 (-1.0R)
+🔴 BOOM900: 1 Trades (0W / 1L) • 0% WR • -$366.94 (-1.0R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 [PAPER FORWARD TEST — DAILY SUMMARY]
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 Paper Sandbox Trades: 9 Trades (3W / 6L • 33.3% WR)
+📈 Theoretical Net PnL: $-787.32 USD (-2.1R)
+💵 Live Capital Impact: $0.00 USD (Real Risk Zero)
+📊 Paper Setups by Pair:
+🟢 BOOM900: 3 Trades (2W / 1L) • +$588.78 (+1.6R)
+🔴 CRASH150N: 4 Trades (0W / 4L) • -$1484.53 (-4.0R)
+🟢 BOOM1000: 2 Trades (1W / 1L) • +$108.43 (+0.3R)
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
