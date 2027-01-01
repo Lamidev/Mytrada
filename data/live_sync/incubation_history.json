@@ -1,49 +1,5 @@
 [
   {
-    "setupId": "CRASH900_BUY_5B_1792593600000",
-    "symbol": "CRASH900",
-    "type": "bullish",
-    "entryPrice": 16996.91,
-    "exitPrice": 16974.68364631373,
-    "outcome": "LOSS",
-    "rMultiple": -1,
-    "pnlUSD": -122.35,
-    "time": "2026-10-21T15:04:34.721Z"
-  },
-  {
-    "setupId": "CRASH600_BUY_5B_1792588200000",
-    "symbol": "CRASH600",
-    "type": "bullish",
-    "entryPrice": 22633.071,
-    "exitPrice": 22704.400891392484,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 159.06,
-    "time": "2026-10-21T15:28:44.917Z"
-  },
-  {
-    "setupId": "BOOM300N_SELL_5B_1792590900000",
-    "symbol": "BOOM300N",
-    "type": "bearish",
-    "entryPrice": 449.188,
-    "exitPrice": 443.5793864438681,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 159.06,
-    "time": "2026-10-21T15:55:50.797Z"
-  },
-  {
-    "setupId": "CRASH600_BUY_5B_1792602000000",
-    "symbol": "CRASH600",
-    "type": "bullish",
-    "entryPrice": 22619.79,
-    "exitPrice": 22681.611065043853,
-    "outcome": "WIN",
-    "rMultiple": 1.3,
-    "pnlUSD": 159.06,
-    "time": "2026-10-21T17:34:18.799Z"
-  },
-  {
     "setupId": "BOOM300N_SELL_5B_1792604100000",
     "symbol": "BOOM300N",
     "type": "bearish",
@@ -6373,5 +6329,61 @@
     "pnlUSD": -416.56,
     "strategy": "Strategy 5B Pro (Paper)",
     "time": "2026-12-31T20:19:33.791Z"
+  },
+  {
+    "setupId": "BOOM900_SELL_5B_1798762200000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9014.564,
+    "stopLoss": 9024.995420843425,
+    "takeProfit": 9001.00315290355,
+    "exitPrice": 9024.995420843425,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -416.56,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2027-01-01T00:44:47.516Z"
+  },
+  {
+    "setupId": "BOOM500_SELL_6PRO_1798769100000",
+    "symbol": "BOOM500",
+    "type": "bearish",
+    "entryPrice": 6573.764,
+    "stopLoss": 6583.51272120909,
+    "takeProfit": 6561.090662428183,
+    "exitPrice": 6583.51272120909,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -416.56,
+    "strategy": "Strategy SMC (Paper)",
+    "time": "2027-01-01T02:26:11.209Z"
+  },
+  {
+    "setupId": "BOOM900_SELL_5B_1798778100000",
+    "symbol": "BOOM900",
+    "type": "bearish",
+    "entryPrice": 9016.569,
+    "stopLoss": 9029.727943720121,
+    "takeProfit": 8999.46237316384,
+    "exitPrice": 9029.727943720121,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -416.56,
+    "strategy": "Strategy 5B Pro (Paper)",
+    "time": "2027-01-01T04:52:43.382Z"
+  },
+  {
+    "setupId": "BOOM1000_SELL_6PRO_1798784400000",
+    "symbol": "BOOM1000",
+    "type": "bearish",
+    "entryPrice": 15982.25,
+    "stopLoss": 15990.293707628683,
+    "takeProfit": 15971.793180082712,
+    "exitPrice": 15990.293707628683,
+    "outcome": "LOSS",
+    "rMultiple": -1,
+    "pnlUSD": -416.56,
+    "strategy": "Strategy SMC (Paper)",
+    "time": "2027-01-01T06:34:28.237Z"
   }
 ]

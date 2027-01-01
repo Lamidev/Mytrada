@@ -5550,5 +5550,37 @@
     "pnlR": -1,
     "confluenceScore": 10,
     "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "BOOM900_SELL_6PRO_1798803000000",
+    "date": "2027-01-01",
+    "time": "2027-01-01T11:46:20.100Z",
+    "symbol": "BOOM900",
+    "type": "SELL",
+    "entryPrice": 9007.101,
+    "stopLoss": 9012.311591646245,
+    "takeProfit": 9000.327230859883,
+    "exitPrice": 9000.327230859883,
+    "outcome": "WIN",
+    "pnlUSD": 541.53,
+    "pnlR": 1.3,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
+  },
+  {
+    "setupId": "BOOM900_SELL_6PRO_1798815000000",
+    "date": "2027-01-01",
+    "time": "2027-01-01T15:11:48.271Z",
+    "symbol": "BOOM900",
+    "type": "SELL",
+    "entryPrice": 9005.325,
+    "stopLoss": 9013.086931958906,
+    "takeProfit": 8995.234488453425,
+    "exitPrice": 8995.234488453425,
+    "outcome": "WIN",
+    "pnlUSD": 552.08,
+    "pnlR": 1.3,
+    "confluenceScore": 10,
+    "strategy": "Strategy SMC"
   }
 ]

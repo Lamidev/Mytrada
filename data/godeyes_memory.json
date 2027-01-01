@@ -9,11 +9,11 @@
     "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 4,
-      "losses": 6,
-      "totalTrades": 10,
-      "winRate": 40,
-      "netR": -0.8,
-      "netUSD": -65.6
+      "losses": 7,
+      "totalTrades": 11,
+      "winRate": 36.4,
+      "netR": -1.8,
+      "netUSD": -147.6
     },
     "recentTrades": [
       {
@@ -123,6 +123,17 @@
         "exitPrice": 6348.267885540255,
         "outcome": "WIN",
         "rMultiple": 1.3,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM500_SELL_6PRO_1798769100000",
+        "date": "2027-01-01T02:26:11.507Z",
+        "type": "bearish",
+        "entryPrice": 6573.764,
+        "exitPrice": 6583.51272120909,
+        "outcome": "LOSS",
+        "rMultiple": -1,
         "rangePct": null,
         "spikes": null
       }
@@ -263,18 +274,18 @@
   "BOOM900": {
     "name": "Boom 900 Index",
     "mode": "BOOM",
-    "pdh": 9106.147,
+    "pdh": 9092.233,
     "pdl": 8945.57,
-    "rangeSpan": 160.57700000000114,
+    "rangeSpan": 146.66300000000047,
     "trendRegime": "BEARISH_MOMENTUM",
-    "healthRating": "🟡 ACTIVE",
+    "healthRating": "⚠️ HIGH-EXHAUSTION SENSITIVITY",
     "stats": {
       "wins": 17,
-      "losses": 19,
-      "totalTrades": 37,
-      "winRate": 47.2,
-      "netR": 3.1,
-      "netUSD": 254.2
+      "losses": 21,
+      "totalTrades": 39,
+      "winRate": 44.7,
+      "netR": 1.1,
+      "netUSD": 90.2
     },
     "recentTrades": [
       {
@@ -629,9 +640,31 @@
         "rMultiple": -1,
         "rangePct": null,
         "spikes": null
+      },
+      {
+        "setupId": "BOOM900_SELL_5B_1798762200000",
+        "date": "2027-01-01T00:44:47.533Z",
+        "type": "bearish",
+        "entryPrice": 9014.564,
+        "exitPrice": 9024.995420843425,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM900_SELL_5B_1798778100000",
+        "date": "2027-01-01T04:52:43.389Z",
+        "type": "bearish",
+        "entryPrice": 9016.569,
+        "exitPrice": 9029.727943720121,
+        "outcome": "LOSS",
+        "rMultiple": -1,
+        "rangePct": null,
+        "spikes": null
       }
     ],
-    "lastUpdated": 1798744429516
+    "lastUpdated": 1798778694593
   },
   "BOOM600": {
     "name": "Boom 600 Index",
@@ -880,11 +913,11 @@
     "healthRating": "🟢 CONSISTENT PERFORMER",
     "stats": {
       "wins": 4,
-      "losses": 2,
-      "totalTrades": 6,
-      "winRate": 66.7,
-      "netR": 3.2,
-      "netUSD": 262.4
+      "losses": 3,
+      "totalTrades": 7,
+      "winRate": 57.1,
+      "netR": 2.2,
+      "netUSD": 180.4
     },
     "recentTrades": [
       {
@@ -950,6 +983,17 @@
         "exitPrice": 16069.430527713053,
         "outcome": "WIN",
         "rMultiple": 1.3,
+        "rangePct": null,
+        "spikes": null
+      },
+      {
+        "setupId": "BOOM1000_SELL_6PRO_1798784400000",
+        "date": "2027-01-01T06:34:28.594Z",
+        "type": "bearish",
+        "entryPrice": 15982.25,
+        "exitPrice": 15990.293707628683,
+        "outcome": "LOSS",
+        "rMultiple": -1,
         "rangePct": null,
         "spikes": null
       }
